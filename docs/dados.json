@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T03:06:03+00:00",
+  "atualizado_em": "2026-11-30T21:58:48+00:00",
   "anos": [
     2026
   ],
@@ -44,9 +44,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 300000000.0,
-            "empenhado": 232508281.63,
-            "liquidado": 116090987.38,
-            "pago": 112892210.76,
+            "empenhado": 232871573.86,
+            "liquidado": 116210702.85,
+            "pago": 113405186.68,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -62,8 +62,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.2069,
                 "dotacao_inicial": 0.0,
-                "empenhado": 232508281.63,
-                "pago": 112892210.76
+                "empenhado": 232871573.86,
+                "pago": 113405186.68
               }
             ]
           }
@@ -86,10 +86,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": 21,
-      "dias_para_urgencia": 7,
-      "dias_para_vigencia": 81,
-      "dias_para_emendas": -32,
+      "dias_para_prorrogacao": 19,
+      "dias_para_urgencia": 5,
+      "dias_para_vigencia": 79,
+      "dias_para_emendas": -34,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -98,13 +98,13 @@
         "rateado": true,
         "base": 300000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 232508281.63,
-        "liquidado": 116090987.38,
-        "pago": 112892210.76,
+        "empenhado": 232871573.86,
+        "liquidado": 116210702.85,
+        "pago": 113405186.68,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 77.5,
-        "pct_pago": 37.6
+        "pct_empenhado": 77.6,
+        "pct_pago": 37.8
       }
     },
     {
@@ -183,10 +183,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": 21,
-      "dias_para_urgencia": 7,
-      "dias_para_vigencia": 81,
-      "dias_para_emendas": -32,
+      "dias_para_prorrogacao": 19,
+      "dias_para_urgencia": 5,
+      "dias_para_vigencia": 79,
+      "dias_para_emendas": -34,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -237,7 +237,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 7520000000.0,
-            "empenhado": 4265266269.23,
+            "empenhado": 4226125713.73,
             "liquidado": 4226125713.73,
             "pago": 4226125713.73,
             "credito_no_ano": 24080000000.0,
@@ -255,7 +255,7 @@
                 "credito_no_ano": 18659000000.0,
                 "fator": 0.3307,
                 "dotacao_inicial": 0.0,
-                "empenhado": 3351444134.22,
+                "empenhado": 3312303578.73,
                 "pago": 3312303578.73
               },
               {
@@ -292,10 +292,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": 9,
-      "dias_para_urgencia": -5,
-      "dias_para_vigencia": 69,
-      "dias_para_emendas": -44,
+      "dias_para_prorrogacao": 7,
+      "dias_para_urgencia": -7,
+      "dias_para_vigencia": 67,
+      "dias_para_emendas": -46,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -304,12 +304,12 @@
         "rateado": true,
         "base": 7520000000.0,
         "credito_no_ano": 24080000000.0,
-        "empenhado": 4265266269.23,
+        "empenhado": 4226125713.73,
         "liquidado": 4226125713.73,
         "pago": 4226125713.73,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 56.7,
+        "pct_empenhado": 56.2,
         "pct_pago": 56.2
       }
     },
@@ -345,7 +345,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 40264400.0,
-            "empenhado": 23435896.64,
+            "empenhado": 28214196.09,
             "liquidado": 0.0,
             "pago": 0.0,
             "credito_no_ano": 53494400.0,
@@ -363,7 +363,7 @@
                 "credito_no_ano": 53494400.0,
                 "fator": 0.7527,
                 "dotacao_inicial": 0.0,
-                "empenhado": 23435896.64,
+                "empenhado": 28214196.09,
                 "pago": 0.0
               }
             ]
@@ -384,9 +384,9 @@
             "rateado": false,
             "contaminadas": 0,
             "base": 24025000.0,
-            "empenhado": 11624557.0,
+            "empenhado": 12177406.0,
             "liquidado": 461749.0,
-            "pago": 352444.0,
+            "pago": 460407.0,
             "credito_no_ano": 24025000.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 24025000.0,
@@ -402,8 +402,8 @@
                 "credito_no_ano": 24025000.0,
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
-                "empenhado": 11624557.0,
-                "pago": 352444.0
+                "empenhado": 12177406.0,
+                "pago": 460407.0
               }
             ]
           }
@@ -426,10 +426,10 @@
       "numero_camara": null,
       "mensagem": null,
       "publicacao_dou": null,
-      "dias_para_prorrogacao": -8,
+      "dias_para_prorrogacao": -10,
       "dias_para_urgencia": null,
-      "dias_para_vigencia": 93,
-      "dias_para_emendas": -46,
+      "dias_para_vigencia": 91,
+      "dias_para_emendas": -48,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -438,13 +438,13 @@
         "rateado": true,
         "base": 64289400.0,
         "credito_no_ano": 77519400.0,
-        "empenhado": 35060453.64,
+        "empenhado": 40391602.09,
         "liquidado": 461749.0,
-        "pago": 352444.0,
+        "pago": 460407.0,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 54.5,
-        "pct_pago": 0.5
+        "pct_empenhado": 62.8,
+        "pct_pago": 0.7
       }
     },
     {
@@ -523,10 +523,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -21,
-      "dias_para_urgencia": -35,
-      "dias_para_vigencia": 39,
-      "dias_para_emendas": -74,
+      "dias_para_prorrogacao": -23,
+      "dias_para_urgencia": -37,
+      "dias_para_vigencia": 37,
+      "dias_para_emendas": -76,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -579,7 +579,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 6605000000.0,
-            "empenhado": 3721183121.39,
+            "empenhado": 3685614062.29,
             "liquidado": 3685614062.29,
             "pago": 3685614062.29,
             "credito_no_ano": 24080000000.0,
@@ -597,7 +597,7 @@
                 "credito_no_ano": 18659000000.0,
                 "fator": 0.3005,
                 "dotacao_inicial": 0.0,
-                "empenhado": 3045631646.77,
+                "empenhado": 3010062587.67,
                 "pago": 3010062587.67
               },
               {
@@ -634,10 +634,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": -21,
-      "dias_para_urgencia": -35,
-      "dias_para_vigencia": 39,
-      "dias_para_emendas": -74,
+      "dias_para_prorrogacao": -23,
+      "dias_para_urgencia": -37,
+      "dias_para_vigencia": 37,
+      "dias_para_emendas": -76,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -646,12 +646,12 @@
         "rateado": true,
         "base": 6605000000.0,
         "credito_no_ano": 24080000000.0,
-        "empenhado": 3721183121.39,
+        "empenhado": 3685614062.29,
         "liquidado": 3685614062.29,
         "pago": 3685614062.29,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 56.3,
+        "pct_empenhado": 55.8,
         "pct_pago": 55.8
       }
     },
@@ -691,7 +691,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 3152000000.0,
-            "empenhado": 1792348265.2,
+            "empenhado": 1776159173.21,
             "liquidado": 1776159173.21,
             "pago": 1776159173.21,
             "credito_no_ano": 24080000000.0,
@@ -709,7 +709,7 @@
                 "credito_no_ano": 18659000000.0,
                 "fator": 0.1368,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1386205094.09,
+                "empenhado": 1370016002.09,
                 "pago": 1370016002.09
               },
               {
@@ -746,10 +746,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -36,
-      "dias_para_urgencia": -50,
-      "dias_para_vigencia": 24,
-      "dias_para_emendas": -89,
+      "dias_para_prorrogacao": -38,
+      "dias_para_urgencia": -52,
+      "dias_para_vigencia": 22,
+      "dias_para_emendas": -91,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -758,12 +758,12 @@
         "rateado": true,
         "base": 3152000000.0,
         "credito_no_ano": 24080000000.0,
-        "empenhado": 1792348265.2,
+        "empenhado": 1776159173.21,
         "liquidado": 1776159173.21,
         "pago": 1776159173.21,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 56.9,
+        "pct_empenhado": 56.4,
         "pct_pago": 56.4
       }
     },
@@ -843,10 +843,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -36,
-      "dias_para_urgencia": -50,
-      "dias_para_vigencia": 24,
-      "dias_para_emendas": -89,
+      "dias_para_prorrogacao": -38,
+      "dias_para_urgencia": -52,
+      "dias_para_vigencia": 22,
+      "dias_para_emendas": -91,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -995,10 +995,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -48,
-      "dias_para_urgencia": -62,
-      "dias_para_vigencia": 12,
-      "dias_para_emendas": -101,
+      "dias_para_prorrogacao": -50,
+      "dias_para_urgencia": -64,
+      "dias_para_vigencia": 10,
+      "dias_para_emendas": -103,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1051,7 +1051,7 @@
             "contaminadas": 0,
             "base": 849786560.0,
             "empenhado": 817551683.0,
-            "liquidado": 73379207.0,
+            "liquidado": 79200337.0,
             "pago": 69858848.0,
             "credito_no_ano": 849786560.0,
             "dotacao_inicial": 0.0,
@@ -1092,9 +1092,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 75199400.0,
-            "empenhado": 56674596.36,
-            "liquidado": 15543994.0,
-            "pago": 11154603.0,
+            "empenhado": 58244640.91,
+            "liquidado": 18253405.0,
+            "pago": 15316363.0,
             "credito_no_ano": 115463800.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 115463800.0,
@@ -1111,7 +1111,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 48974074.0,
-                "pago": 11154603.0
+                "pago": 15316363.0
               },
               {
                 "acao": "2798",
@@ -1123,7 +1123,7 @@
                 "credito_no_ano": 53494400.0,
                 "fator": 0.2473,
                 "dotacao_inicial": 0.0,
-                "empenhado": 7700522.36,
+                "empenhado": 9270566.91,
                 "pago": 0.0
               }
             ]
@@ -1147,10 +1147,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": -48,
-      "dias_para_urgencia": -62,
-      "dias_para_vigencia": 12,
-      "dias_para_emendas": -101,
+      "dias_para_prorrogacao": -50,
+      "dias_para_urgencia": -64,
+      "dias_para_vigencia": 10,
+      "dias_para_emendas": -103,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1159,13 +1159,13 @@
         "rateado": true,
         "base": 924985960.0,
         "credito_no_ano": 965250360.0,
-        "empenhado": 874226279.36,
-        "liquidado": 88923201.0,
-        "pago": 81013451.0,
+        "empenhado": 875796323.91,
+        "liquidado": 97453742.0,
+        "pago": 85175211.0,
         "acoes": 3,
         "acoes_ausentes": 0,
-        "pct_empenhado": 94.5,
-        "pct_pago": 8.8
+        "pct_empenhado": 94.7,
+        "pct_pago": 9.2
       }
     },
     {
@@ -1202,9 +1202,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 360000000.0,
-            "empenhado": 279009937.95,
-            "liquidado": 139309184.86,
-            "pago": 135470652.91,
+            "empenhado": 279445888.63,
+            "liquidado": 139452843.42,
+            "pago": 136086224.02,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -1220,8 +1220,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.2482,
                 "dotacao_inicial": 0.0,
-                "empenhado": 279009937.95,
-                "pago": 135470652.91
+                "empenhado": 279445888.63,
+                "pago": 136086224.02
               }
             ]
           }
@@ -1244,10 +1244,10 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": -48,
-      "dias_para_urgencia": -62,
-      "dias_para_vigencia": 12,
-      "dias_para_emendas": -101,
+      "dias_para_prorrogacao": -50,
+      "dias_para_urgencia": -64,
+      "dias_para_vigencia": 10,
+      "dias_para_emendas": -103,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1256,13 +1256,13 @@
         "rateado": true,
         "base": 360000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 279009937.95,
-        "liquidado": 139309184.86,
-        "pago": 135470652.91,
+        "empenhado": 279445888.63,
+        "liquidado": 139452843.42,
+        "pago": 136086224.02,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 77.5,
-        "pct_pago": 37.6
+        "pct_empenhado": 77.6,
+        "pct_pago": 37.8
       }
     },
     {
@@ -1277,7 +1277,7 @@
       "emendas_inicio": "2026-07-31",
       "emendas_fim": "2026-08-10",
       "emendas_total": 0,
-      "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "situacao": "SEM EFICÁCIA",
       "norma": null,
       "codigo_materia": "175319",
       "url_materia": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175319",
@@ -1300,7 +1300,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 3473000000.0,
-            "empenhado": 2052693175.37,
+            "empenhado": 2038546750.94,
             "liquidado": 2038546750.94,
             "pago": 2038546750.94,
             "credito_no_ano": 24080000000.0,
@@ -1318,7 +1318,7 @@
                 "credito_no_ano": 18659000000.0,
                 "fator": 0.1195,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1211299905.89,
+                "empenhado": 1197153481.45,
                 "pago": 1197153481.45
               },
               {
@@ -1353,12 +1353,12 @@
       "mensagem": "MSG 634/2026",
       "publicacao_dou": "2026-07-31",
       "vigente": false,
-      "encerrada": false,
+      "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -61,
-      "dias_para_urgencia": -75,
-      "dias_para_vigencia": -1,
-      "dias_para_emendas": -110,
+      "dias_para_prorrogacao": -63,
+      "dias_para_urgencia": -77,
+      "dias_para_vigencia": -3,
+      "dias_para_emendas": -112,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1367,12 +1367,12 @@
         "rateado": true,
         "base": 3473000000.0,
         "credito_no_ano": 24080000000.0,
-        "empenhado": 2052693175.37,
+        "empenhado": 2038546750.94,
         "liquidado": 2038546750.94,
         "pago": 2038546750.94,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 59.1,
+        "pct_empenhado": 58.7,
         "pct_pago": 58.7
       }
     },
@@ -1411,7 +1411,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 3330000000.0,
-            "empenhado": 1973279510.81,
+            "empenhado": 1959957765.83,
             "liquidado": 1959957765.83,
             "pago": 1959957765.83,
             "credito_no_ano": 24080000000.0,
@@ -1429,7 +1429,7 @@
                 "credito_no_ano": 18659000000.0,
                 "fator": 0.1125,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1140686010.03,
+                "empenhado": 1127364265.05,
                 "pago": 1127364265.05
               },
               {
@@ -1466,10 +1466,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -69,
-      "dias_para_urgencia": -83,
-      "dias_para_vigencia": -9,
-      "dias_para_emendas": -110,
+      "dias_para_prorrogacao": -71,
+      "dias_para_urgencia": -85,
+      "dias_para_vigencia": -11,
+      "dias_para_emendas": -112,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1478,12 +1478,12 @@
         "rateado": true,
         "base": 3330000000.0,
         "credito_no_ano": 24080000000.0,
-        "empenhado": 1973279510.81,
+        "empenhado": 1959957765.83,
         "liquidado": 1959957765.83,
         "pago": 1959957765.83,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 59.3,
+        "pct_empenhado": 58.9,
         "pct_pago": 58.9
       }
     },
@@ -1522,8 +1522,8 @@
             "contaminadas": 0,
             "base": 547000000.0,
             "empenhado": 547000000.0,
-            "liquidado": 390551897.0,
-            "pago": 390551897.0,
+            "liquidado": 391595171.0,
+            "pago": 391595171.0,
             "credito_no_ano": 547000000.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 547000000.0,
@@ -1540,7 +1540,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 547000000.0,
-                "pago": 390551897.0
+                "pago": 391595171.0
               }
             ]
           }
@@ -1563,10 +1563,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -71,
-      "dias_para_urgencia": -85,
-      "dias_para_vigencia": -11,
-      "dias_para_emendas": -110,
+      "dias_para_prorrogacao": -73,
+      "dias_para_urgencia": -87,
+      "dias_para_vigencia": -13,
+      "dias_para_emendas": -112,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1576,12 +1576,12 @@
         "base": 547000000.0,
         "credito_no_ano": 547000000.0,
         "empenhado": 547000000.0,
-        "liquidado": 390551897.0,
-        "pago": 390551897.0,
+        "liquidado": 391595171.0,
+        "pago": 391595171.0,
         "acoes": 1,
         "acoes_ausentes": 0,
         "pct_empenhado": 100.0,
-        "pct_pago": 71.4
+        "pct_pago": 71.6
       }
     },
     {
@@ -1619,8 +1619,8 @@
             "contaminadas": 0,
             "base": 270000000.0,
             "empenhado": 269086916.0,
-            "liquidado": 97193653.0,
-            "pago": 89523116.0,
+            "liquidado": 251123316.0,
+            "pago": 90600941.0,
             "credito_no_ano": 270000000.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 270000000.0,
@@ -1637,7 +1637,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 269086916.0,
-                "pago": 89523116.0
+                "pago": 90600941.0
               }
             ]
           }
@@ -1797,10 +1797,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -76,
-      "dias_para_urgencia": -90,
-      "dias_para_vigencia": -16,
-      "dias_para_emendas": -113,
+      "dias_para_prorrogacao": -78,
+      "dias_para_urgencia": -92,
+      "dias_para_vigencia": -18,
+      "dias_para_emendas": -115,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1810,8 +1810,8 @@
         "base": 13285000000.0,
         "credito_no_ano": 13285000000.0,
         "empenhado": 13284086916.0,
-        "liquidado": 2290458236.0,
-        "pago": 2282787699.0,
+        "liquidado": 2444387899.0,
+        "pago": 2283865524.0,
         "acoes": 5,
         "acoes_ausentes": 0,
         "pct_empenhado": 100.0,
@@ -1894,10 +1894,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -93,
-      "dias_para_urgencia": -107,
-      "dias_para_vigencia": -33,
-      "dias_para_emendas": -145,
+      "dias_para_prorrogacao": -95,
+      "dias_para_urgencia": -109,
+      "dias_para_vigencia": -35,
+      "dias_para_emendas": -147,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -1991,10 +1991,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -99,
-      "dias_para_urgencia": -113,
-      "dias_para_vigencia": -39,
-      "dias_para_emendas": -151,
+      "dias_para_prorrogacao": -101,
+      "dias_para_urgencia": -115,
+      "dias_para_vigencia": -41,
+      "dias_para_emendas": -153,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2088,10 +2088,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -103,
-      "dias_para_urgencia": -117,
-      "dias_para_vigencia": -43,
-      "dias_para_emendas": -156,
+      "dias_para_prorrogacao": -105,
+      "dias_para_urgencia": -119,
+      "dias_para_vigencia": -45,
+      "dias_para_emendas": -158,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2145,8 +2145,8 @@
             "contaminadas": 0,
             "base": 194417722.0,
             "empenhado": 194417722.0,
-            "liquidado": 97955977.0,
-            "pago": 88962575.0,
+            "liquidado": 100093102.0,
+            "pago": 91099700.0,
             "credito_no_ano": 194417722.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 194417722.0,
@@ -2163,7 +2163,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 149274818.0,
-                "pago": 52382582.0
+                "pago": 54519707.0
               },
               {
                 "acao": "214N",
@@ -2199,8 +2199,8 @@
             "contaminadas": 0,
             "base": 143065710.0,
             "empenhado": 142477771.0,
-            "liquidado": 97370448.0,
-            "pago": 92435771.0,
+            "liquidado": 97405499.0,
+            "pago": 92439181.0,
             "credito_no_ano": 143065710.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 143065710.0,
@@ -2217,7 +2217,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 142477771.0,
-                "pago": 92435771.0
+                "pago": 92439181.0
               }
             ]
           }
@@ -2240,10 +2240,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -107,
-      "dias_para_urgencia": -121,
-      "dias_para_vigencia": -47,
-      "dias_para_emendas": -159,
+      "dias_para_prorrogacao": -109,
+      "dias_para_urgencia": -123,
+      "dias_para_vigencia": -49,
+      "dias_para_emendas": -161,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2253,12 +2253,12 @@
         "base": 337483432.0,
         "credito_no_ano": 337483432.0,
         "empenhado": 336895493.0,
-        "liquidado": 195326425.0,
-        "pago": 181398346.0,
+        "liquidado": 197498601.0,
+        "pago": 183538881.0,
         "acoes": 3,
         "acoes_ausentes": 0,
         "pct_empenhado": 99.8,
-        "pct_pago": 53.8
+        "pct_pago": 54.4
       }
     },
     {
@@ -2337,10 +2337,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -114,
-      "dias_para_urgencia": -128,
-      "dias_para_vigencia": -54,
-      "dias_para_emendas": -166,
+      "dias_para_prorrogacao": -116,
+      "dias_para_urgencia": -130,
+      "dias_para_vigencia": -56,
+      "dias_para_emendas": -168,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2448,10 +2448,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -120,
-      "dias_para_urgencia": -134,
-      "dias_para_vigencia": -60,
-      "dias_para_emendas": -173,
+      "dias_para_prorrogacao": -122,
+      "dias_para_urgencia": -136,
+      "dias_para_vigencia": -62,
+      "dias_para_emendas": -175,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2545,10 +2545,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -127,
-      "dias_para_urgencia": -141,
-      "dias_para_vigencia": -67,
-      "dias_para_emendas": -180,
+      "dias_para_prorrogacao": -129,
+      "dias_para_urgencia": -143,
+      "dias_para_vigencia": -69,
+      "dias_para_emendas": -182,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2642,10 +2642,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -117,
-      "dias_para_urgencia": -147,
-      "dias_para_vigencia": -57,
-      "dias_para_emendas": -186,
+      "dias_para_prorrogacao": -119,
+      "dias_para_urgencia": -149,
+      "dias_para_vigencia": -59,
+      "dias_para_emendas": -188,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2697,9 +2697,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 305000000.0,
-            "empenhado": 236383419.65,
-            "liquidado": 118025837.17,
-            "pago": 114773747.6,
+            "empenhado": 236752766.75,
+            "liquidado": 118147547.9,
+            "pago": 115295273.12,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -2715,8 +2715,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.2103,
                 "dotacao_inicial": 0.0,
-                "empenhado": 236383419.65,
-                "pago": 114773747.6
+                "empenhado": 236752766.75,
+                "pago": 115295273.12
               }
             ]
           }
@@ -2739,10 +2739,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -149,
-      "dias_para_urgencia": -163,
-      "dias_para_vigencia": -89,
-      "dias_para_emendas": -201,
+      "dias_para_prorrogacao": -151,
+      "dias_para_urgencia": -165,
+      "dias_para_vigencia": -91,
+      "dias_para_emendas": -203,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2751,13 +2751,13 @@
         "rateado": true,
         "base": 305000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 236383419.65,
-        "liquidado": 118025837.17,
-        "pago": 114773747.6,
+        "empenhado": 236752766.75,
+        "liquidado": 118147547.9,
+        "pago": 115295273.12,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 77.5,
-        "pct_pago": 37.6
+        "pct_empenhado": 77.6,
+        "pct_pago": 37.8
       }
     },
     {
@@ -2891,10 +2891,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -153,
-      "dias_para_urgencia": -167,
-      "dias_para_vigencia": -93,
-      "dias_para_emendas": -206,
+      "dias_para_prorrogacao": -155,
+      "dias_para_urgencia": -169,
+      "dias_para_vigencia": -95,
+      "dias_para_emendas": -208,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -2988,10 +2988,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -154,
-      "dias_para_urgencia": -168,
-      "dias_para_vigencia": -94,
-      "dias_para_emendas": -207,
+      "dias_para_prorrogacao": -156,
+      "dias_para_urgencia": -170,
+      "dias_para_vigencia": -96,
+      "dias_para_emendas": -209,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3085,10 +3085,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -155,
-      "dias_para_urgencia": -169,
-      "dias_para_vigencia": -95,
-      "dias_para_emendas": -208,
+      "dias_para_prorrogacao": -157,
+      "dias_para_urgencia": -171,
+      "dias_para_vigencia": -97,
+      "dias_para_emendas": -210,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3140,9 +3140,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 285000000.0,
-            "empenhado": 220882867.55,
-            "liquidado": 110286438.01,
-            "pago": 107247600.22,
+            "empenhado": 221227995.16,
+            "liquidado": 110400167.71,
+            "pago": 107734927.35,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -3158,8 +3158,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.1965,
                 "dotacao_inicial": 0.0,
-                "empenhado": 220882867.55,
-                "pago": 107247600.22
+                "empenhado": 221227995.16,
+                "pago": 107734927.35
               }
             ]
           }
@@ -3182,10 +3182,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -187,
-      "dias_para_urgencia": -201,
-      "dias_para_vigencia": -127,
-      "dias_para_emendas": -236,
+      "dias_para_prorrogacao": -189,
+      "dias_para_urgencia": -203,
+      "dias_para_vigencia": -129,
+      "dias_para_emendas": -238,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3194,13 +3194,13 @@
         "rateado": true,
         "base": 285000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 220882867.55,
-        "liquidado": 110286438.01,
-        "pago": 107247600.22,
+        "empenhado": 221227995.16,
+        "liquidado": 110400167.71,
+        "pago": 107734927.35,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 77.5,
-        "pct_pago": 37.6
+        "pct_empenhado": 77.6,
+        "pct_pago": 37.8
       }
     },
     {
@@ -3320,10 +3320,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -187,
-      "dias_para_urgencia": -201,
-      "dias_para_vigencia": -127,
-      "dias_para_emendas": -236,
+      "dias_para_prorrogacao": -189,
+      "dias_para_urgencia": -203,
+      "dias_para_vigencia": -129,
+      "dias_para_emendas": -238,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3417,10 +3417,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -195,
-      "dias_para_urgencia": -209,
-      "dias_para_vigencia": -135,
-      "dias_para_emendas": -248,
+      "dias_para_prorrogacao": -197,
+      "dias_para_urgencia": -211,
+      "dias_para_vigencia": -137,
+      "dias_para_emendas": -250,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3678,10 +3678,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -196,
-      "dias_para_urgencia": -210,
-      "dias_para_vigencia": -136,
-      "dias_para_emendas": -249,
+      "dias_para_prorrogacao": -198,
+      "dias_para_urgencia": -212,
+      "dias_para_vigencia": -138,
+      "dias_para_emendas": -251,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3789,10 +3789,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -205,
-      "dias_para_urgencia": -219,
-      "dias_para_vigencia": -145,
-      "dias_para_emendas": -257,
+      "dias_para_prorrogacao": -207,
+      "dias_para_urgencia": -221,
+      "dias_para_vigencia": -147,
+      "dias_para_emendas": -259,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3844,9 +3844,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 220000000.0,
-            "empenhado": 170506073.19,
-            "liquidado": 85133390.75,
-            "pago": 82787621.22,
+            "empenhado": 170772487.49,
+            "liquidado": 85221182.09,
+            "pago": 83163803.57,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -3862,8 +3862,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.1517,
                 "dotacao_inicial": 0.0,
-                "empenhado": 170506073.19,
-                "pago": 82787621.22
+                "empenhado": 170772487.49,
+                "pago": 83163803.57
               }
             ]
           }
@@ -3927,10 +3927,10 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -240,
-      "dias_para_urgencia": -254,
-      "dias_para_vigencia": -180,
-      "dias_para_emendas": -292,
+      "dias_para_prorrogacao": -242,
+      "dias_para_urgencia": -256,
+      "dias_para_vigencia": -182,
+      "dias_para_emendas": -294,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
@@ -3939,13 +3939,13 @@
         "rateado": true,
         "base": 250000000.0,
         "credito_no_ano": 1480206078.0,
-        "empenhado": 200506073.19,
-        "liquidado": 85133390.75,
-        "pago": 82787621.22,
+        "empenhado": 200772487.49,
+        "liquidado": 85221182.09,
+        "pago": 83163803.57,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 80.2,
-        "pct_pago": 33.1
+        "pct_empenhado": 80.3,
+        "pct_pago": 33.3
       }
     }
   ]
