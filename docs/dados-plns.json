@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T06:33:05+00:00",
+  "atualizado_em": "2026-12-03T10:59:45+00:00",
   "anos": [
     2026
   ],
@@ -987,7 +987,7 @@
               "dotacao_atual": 1065720991305.0,
               "aumento_pct": 14.2,
               "empenhado": 1057311513669.0,
-              "pago": 911073856543.0,
+              "pago": 938007976340.0,
               "descricao_siop": "Benefícios Previdenciários",
               "subtitulo_desc": "Nacional"
             }
@@ -1033,7 +1033,7 @@
               "dotacao_atual": 54992331122.0,
               "aumento_pct": 13.1,
               "empenhado": 50252338372.0,
-              "pago": 47593326986.0,
+              "pago": 48600735960.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa Idosa e da Renda Mensal Vitalícia (RMV) por Idade",
               "subtitulo_desc": "Nacional"
             },
@@ -1047,8 +1047,8 @@
               "dotacao_inicial": 68247715106.0,
               "dotacao_atual": 72974161167.0,
               "aumento_pct": 2.0,
-              "empenhado": 71495576073.0,
-              "pago": 68518743813.0,
+              "empenhado": 72892423798.0,
+              "pago": 69841540950.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa com Deficiência e da Renda Mensal Vitalícia (RMV) por Invalidez",
               "subtitulo_desc": "Nacional"
             }
@@ -1188,11 +1188,11 @@
       "tipo": "Crédito Especial",
       "ementa": "",
       "valor_total": 2284945.0,
-      "relator": null,
+      "relator": "Deputado Federal Inácio Arruda (PCdoB/CE)",
       "emendas_inicio": "2026-10-16",
       "emendas_fim": "2026-10-23",
       "emendas_total": 0,
-      "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "situacao": "MATÉRIA COM A RELATORIA",
       "norma": null,
       "codigo_materia": "175219",
       "url_materia": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175219",
@@ -1846,7 +1846,7 @@
       "acao_legislativa": "Recebida a Mensagem Presidencial nº 603/2026 em 17/07/2026. A matéria aguarda despacho do Presidente do Congresso Nacional para envio à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização.",
       "origem": "anexo",
       "encerrado": false,
-      "sem_relator": true,
+      "sem_relator": false,
       "apresentacao": "2026-07-17",
       "despacho": null,
       "mensagem": "MSG 603/2026",
@@ -1892,7 +1892,7 @@
               "dotacao_atual": 369723.0,
               "aumento_pct": 69.8,
               "empenhado": 369723.0,
-              "pago": 237805.0,
+              "pago": 256438.0,
               "descricao_siop": "Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
               "subtitulo_desc": "Em Brasília - DF"
             }
@@ -1914,8 +1914,8 @@
               "dotacao_inicial": 926000.0,
               "dotacao_atual": 2381000.0,
               "aumento_pct": 157.1,
-              "empenhado": 1722824.0,
-              "pago": 1057976.0,
+              "empenhado": 1737480.0,
+              "pago": 1071176.0,
               "descricao_siop": "Promoção e Fomento à Cultura Brasileira",
               "subtitulo_desc": "Nacional"
             }
@@ -1968,7 +1968,7 @@
               "dotacao_atual": 4940000.0,
               "aumento_pct": 38.6,
               "empenhado": 400000.0,
-              "pago": 236151.0,
+              "pago": 245007.0,
               "descricao_siop": "Apoio à Gestão de Projetos Públicos de Irrigação",
               "subtitulo_desc": "Nacional"
             },
@@ -2052,7 +2052,7 @@
               "dotacao_atual": 2124424.0,
               "aumento_pct": 1.9,
               "empenhado": 2093863.0,
-              "pago": 1616846.0,
+              "pago": 1756702.0,
               "descricao_siop": "Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
               "subtitulo_desc": "Nacional"
             }
@@ -2565,7 +2565,7 @@
               "dotacao_atual": 12968.0,
               "aumento_pct": null,
               "empenhado": 12968.0,
-              "pago": 0.0,
+              "pago": 1081.0,
               "descricao_siop": "Benefícios de Legislação Especial",
               "subtitulo_desc": "No Estado da Paraíba"
             }
@@ -2611,7 +2611,7 @@
               "dotacao_atual": 21073.0,
               "aumento_pct": null,
               "empenhado": 21073.0,
-              "pago": 16210.0,
+              "pago": 17831.0,
               "descricao_siop": "Benefícios de Legislação Especial",
               "subtitulo_desc": "No Estado de Goiás"
             }
@@ -2779,7 +2779,7 @@
               "dotacao_inicial": 0.0,
               "dotacao_atual": 3000000.0,
               "aumento_pct": null,
-              "empenhado": 0.0,
+              "empenhado": 3000000.0,
               "pago": 0.0,
               "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
               "subtitulo_desc": "Nacional"
@@ -2854,7 +2854,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 674652769.0,
-              "dotacao_atual": 1331428816.0,
+              "dotacao_atual": 1349428816.0,
               "aumento_pct": 72.4,
               "empenhado": 843302873.0,
               "pago": 843302873.0,
@@ -3095,7 +3095,7 @@
               "dotacao_atual": 29600000.0,
               "aumento_pct": 77.7,
               "empenhado": 29600000.0,
-              "pago": 24992593.0,
+              "pago": 25287941.0,
               "descricao_siop": "Construção do Edifício-Sede da Justiça Federal em Foz do Iguaçu - PR",
               "subtitulo_desc": "No Município de Foz do Iguaçu - PR"
             },
@@ -3110,7 +3110,7 @@
               "dotacao_atual": 12538274.0,
               "aumento_pct": 1034.5,
               "empenhado": 12538274.0,
-              "pago": 3330068.0,
+              "pago": 3363074.0,
               "descricao_siop": "Construção do Edifício-Sede da Justiça Federal em Blumenau - SC",
               "subtitulo_desc": "No Município de Blumenau - SC"
             },
@@ -3125,7 +3125,7 @@
               "dotacao_atual": 6878000.0,
               "aumento_pct": 104.3,
               "empenhado": 6878000.0,
-              "pago": 3905455.0,
+              "pago": 4008546.0,
               "descricao_siop": "Construção de Edifício-Sede da Justiça Federal em Juazeiro do Norte - CE",
               "subtitulo_desc": "No Município de Juazeiro do Norte - CE"
             }
@@ -3148,7 +3148,7 @@
               "dotacao_atual": 3168973.0,
               "aumento_pct": 10.6,
               "empenhado": 2816890.0,
-              "pago": 2141631.0,
+              "pago": 2185793.0,
               "descricao_siop": "Publicidade Institucional e de Utilidade Pública",
               "subtitulo_desc": "Na 1ª Região da Justiça Federal - AC, AM, AP, BA, DF, GO, MA, MT, PA, PI, RO, RR, TO"
             }
@@ -3171,7 +3171,7 @@
               "dotacao_atual": 11310555.0,
               "aumento_pct": 364.5,
               "empenhado": 554446.0,
-              "pago": 435501.0,
+              "pago": 491005.0,
               "descricao_siop": "Conservação e Recuperação do Patrimônio da União",
               "subtitulo_desc": "Na 4ª Região da Justiça Federal - PR, RS, SC"
             }
@@ -3193,8 +3193,8 @@
               "dotacao_inicial": 89868054.0,
               "dotacao_atual": 120692506.0,
               "aumento_pct": 8.9,
-              "empenhado": 81392798.0,
-              "pago": 58937396.0,
+              "empenhado": 81430124.0,
+              "pago": 59541479.0,
               "descricao_siop": "Julgamento de Causas na Justiça Federal",
               "subtitulo_desc": "Na 6ª Região da Justiça Federal - MG"
             }
@@ -3262,8 +3262,8 @@
               "dotacao_inicial": 12000000.0,
               "dotacao_atual": 29254425.0,
               "aumento_pct": 118.8,
-              "empenhado": 19146694.0,
-              "pago": 19146694.0,
+              "empenhado": 20227608.0,
+              "pago": 19184526.0,
               "descricao_siop": "Construção do Edifício-Sede da Procuradoria da República de Natal - RN",
               "subtitulo_desc": "No Município de Natal - RN"
             }
@@ -3871,10 +3871,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 104580102.0,
-              "dotacao_atual": 139197455.0,
+              "dotacao_atual": 139232455.0,
               "aumento_pct": 9.4,
-              "empenhado": 110580854.0,
-              "pago": 61989200.0,
+              "empenhado": 110758320.0,
+              "pago": 62566792.0,
               "descricao_siop": "Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade",
               "subtitulo_desc": "Nacional"
             }
@@ -3894,10 +3894,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 380258708.0,
-              "dotacao_atual": 607335637.0,
+              "dotacao_atual": 607595637.0,
               "aumento_pct": 27.1,
-              "empenhado": 470919537.0,
-              "pago": 349987908.0,
+              "empenhado": 476232618.0,
+              "pago": 353425910.0,
               "descricao_siop": "Prevenção e Repressão ao Tráfico Ilícito de Drogas e a Crimes Praticados contra Bens, Serviços e Interesses da União",
               "subtitulo_desc": "Nacional"
             },
@@ -3911,8 +3911,8 @@
               "dotacao_inicial": 339885557.0,
               "dotacao_atual": 431695157.0,
               "aumento_pct": 2.0,
-              "empenhado": 324687097.0,
-              "pago": 278421993.0,
+              "empenhado": 358430100.0,
+              "pago": 278579588.0,
               "descricao_siop": "Manutenção do Sistema de Emissão de Passaporte, Controle do Tráfego Internacional e de Registros de Estrangeiros",
               "subtitulo_desc": "Nacional"
             }
@@ -3934,8 +3934,8 @@
               "dotacao_inicial": 120001000.0,
               "dotacao_atual": 175023668.0,
               "aumento_pct": 4.1,
-              "empenhado": 97345852.0,
-              "pago": 41431115.0,
+              "empenhado": 111442167.0,
+              "pago": 42771094.0,
               "descricao_siop": "Apoio e Fomento a Projetos de Defesa de Direitos Difusos",
               "subtitulo_desc": "Nacional"
             }
@@ -3957,8 +3957,8 @@
               "dotacao_inicial": 14146660.0,
               "dotacao_atual": 19683325.0,
               "aumento_pct": 14.1,
-              "empenhado": 15881469.0,
-              "pago": 12429505.0,
+              "empenhado": 17291881.0,
+              "pago": 12494347.0,
               "descricao_siop": "Administração da Unidade",
               "subtitulo_desc": "Nacional"
             },
@@ -3972,8 +3972,8 @@
               "dotacao_inicial": 11544660.0,
               "dotacao_atual": 14936347.0,
               "aumento_pct": 4.4,
-              "empenhado": 13726324.0,
-              "pago": 11694461.0,
+              "empenhado": 13726293.0,
+              "pago": 11738208.0,
               "descricao_siop": "Suporte à Fiscalização em Instalações sob Controle Regulatório, nas Áreas de Proteção Radiológica Ambiental, Ocupacional e do Paciente",
               "subtitulo_desc": "Nacional"
             }
@@ -4051,11 +4051,11 @@
       "tipo": "Crédito Suplementar",
       "ementa": "",
       "valor_total": 3154928.0,
-      "relator": null,
+      "relator": "Deputado Federal Zé Vitor (PL/MG)",
       "emendas_inicio": "2026-06-16",
       "emendas_fim": "2026-06-23",
       "emendas_total": 0,
-      "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "situacao": "MATÉRIA COM A RELATORIA",
       "norma": null,
       "codigo_materia": "173741",
       "url_materia": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173741",
@@ -4076,7 +4076,7 @@
               "dotacao_inicial": 36504001.0,
               "dotacao_atual": 54462258.0,
               "aumento_pct": 3.5,
-              "empenhado": 48254417.0,
+              "empenhado": 52893462.0,
               "pago": 45358260.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio São Francisco"
@@ -4106,7 +4106,7 @@
               "dotacao_inicial": 18592964.0,
               "dotacao_atual": 25857986.0,
               "aumento_pct": 2.8,
-              "empenhado": 24916250.0,
+              "empenhado": 25857986.0,
               "pago": 19152160.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio Grande"
@@ -4121,7 +4121,7 @@
               "dotacao_inicial": 15623235.0,
               "dotacao_atual": 22285085.0,
               "aumento_pct": 3.1,
-              "empenhado": 20988858.0,
+              "empenhado": 22285085.0,
               "pago": 13075194.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio Paranaíba"
@@ -4198,7 +4198,7 @@
       "acao_legislativa": "Recebida a Mensagem Presidencial nº 321/2026 em 24/04/2026. A matéria aguarda despacho do Presidente do Congresso Nacional para envio à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização.",
       "origem": "anexo",
       "encerrado": false,
-      "sem_relator": true,
+      "sem_relator": false,
       "apresentacao": "2026-04-24",
       "despacho": "2026-06-11",
       "mensagem": "MSG 321/2026",
@@ -4247,8 +4247,8 @@
               "dotacao_inicial": 411043307.0,
               "dotacao_atual": 388982538.0,
               "aumento_pct": 58.4,
-              "empenhado": 353891241.0,
-              "pago": 11010603.0,
+              "empenhado": 354030483.0,
+              "pago": 11013814.0,
               "descricao_siop": "Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária",
               "subtitulo_desc": "Nacional"
             }
@@ -4328,8 +4328,8 @@
               "dotacao_inicial": 15255476.0,
               "dotacao_atual": 32293395.0,
               "aumento_pct": 86.4,
-              "empenhado": 7527738.0,
-              "pago": 4272005.0,
+              "empenhado": 24536266.0,
+              "pago": 4274230.0,
               "descricao_siop": "Fomento à Pesquisa e ao Desenvolvimento Científico e Tecnológico",
               "subtitulo_desc": "Nacional"
             }
