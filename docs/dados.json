@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T02:19:39+00:00",
+  "atualizado_em": "2026-12-12T02:08:43+00:00",
   "anos": [
     2026
   ],
@@ -10,7 +10,74 @@
   },
   "uo_sem_correspondencia": [],
   "sem_anexo": [],
-  "acoes_ausentes_no_siop": [],
+  "acoes_ausentes_no_siop": [
+    "MPV 1333/2026 · UO 53101 · ação 22BO · subtítulo 6500",
+    "MPV 1333/2026 · UO 53204 · ação 14VI · subtítulo 6500",
+    "MPV 1339/2026 · UO 53101 · ação 00XZ · subtítulo 6500",
+    "MPV 1339/2026 · UO 53101 · ação 22BO · subtítulo 6507",
+    "MPV 1342/2026 · UO 55101 · ação 21H0 · subtítulo 6500",
+    "MPV 1342/2026 · UO 55901 · ação 219G · subtítulo 6503",
+    "MPV 1342/2026 · UO 56101 · ação 00AF · subtítulo 6502",
+    "MPV 1342/2026 · UO 71101 · ação 00Y0 · subtítulo 6500",
+    "MPV 1342/2026 · UO 74102 · ação 00WH · subtítulo 6502",
+    "MPV 1344/2026 · UO 32265 · ação 00QU · subtítulo 6500",
+    "MPV 1346/2026 · UO 49201 · ação 211A · subtítulo 6502",
+    "MPV 1346/2026 · UO 74203 · ação 0427 · subtítulo 6501",
+    "MPV 1347/2026 · UO 53101 · ação 22BO · subtítulo 6500",
+    "MPV 1351/2026 · UO 32265 · ação 00Y4 · subtítulo 6500",
+    "MPV 1352/2026 · UO 71905 · ação 00XO · subtítulo 6500",
+    "MPV 1354/2026 · UO 71101 · ação 00ED · subtítulo 6500",
+    "MPV 1354/2026 · UO 71101 · ação 00Y7 · subtítulo 6500",
+    "MPV 1354/2026 · UO 74102 · ação 00Y6 · subtítulo 6500",
+    "MPV 1356/2026 · UO 53101 · ação 22BO · subtítulo 6500",
+    "MPV 1361/2026 · UO 53101 · ação 00XZ · subtítulo 6500",
+    "MPV 1362/2026 · UO 74102 · ação 00YA · subtítulo 6500",
+    "MPV 1364/2026 · UO 55101 · ação 20GD · subtítulo 6510",
+    "MPV 1364/2026 · UO 55101 · ação 2798 · subtítulo 6509",
+    "MPV 1365/2026 · UO 74102 · ação 00Y8 · subtítulo 6500",
+    "MPV 1367/2026 · UO 44201 · ação 214M · subtítulo 6504",
+    "MPV 1367/2026 · UO 44201 · ação 214N · subtítulo 6502",
+    "MPV 1367/2026 · UO 44207 · ação 214P · subtítulo 6504",
+    "MPV 1368/2026 · UO 68902 · ação 00X8 · subtítulo 6500",
+    "MPV 1371/2026 · UO 71101 · ação 00ED · subtítulo 6500",
+    "MPV 1372/2026 · UO 32265 · ação 00Y3 · subtítulo 6500",
+    "MPV 1377/2026 · UO 22101 · ação 00YJ · subtítulo 6500",
+    "MPV 1377/2026 · UO 63101 · ação 00Y2 · subtítulo 6500",
+    "MPV 1377/2026 · UO 74102 · ação 00YG · subtítulo 6500",
+    "MPV 1377/2026 · UO 74102 · ação 00YH · subtítulo 6500",
+    "MPV 1377/2026 · UO 74910 · ação 00YI · subtítulo 6500",
+    "MPV 1378/2026 · UO 33201 · ação 00XK · subtítulo 6500",
+    "MPV 1380/2026 · UO 32265 · ação 00YN · subtítulo 6500",
+    "MPV 1380/2026 · UO 32265 · ação 00YO · subtítulo 6500",
+    "MPV 1381/2026 · UO 32265 · ação 00YN · subtítulo 6500",
+    "MPV 1381/2026 · UO 32265 · ação 00YO · subtítulo 6500",
+    "MPV 1383/2026 · UO 53101 · ação 22BO · subtítulo 6500",
+    "MPV 1384/2026 · UO 49202 · ação 2130 · subtítulo 6502",
+    "MPV 1384/2026 · UO 55101 · ação 2792 · subtítulo 6508",
+    "MPV 1384/2026 · UO 55101 · ação 2798 · subtítulo 6510",
+    "MPV 1385/2026 · UO 56101 · ação 00VE · subtítulo 6500",
+    "MPV 1385/2026 · UO 71101 · ação 00ED · subtítulo 6500",
+    "MPV 1385/2026 · UO 71101 · ação 00EE · subtítulo 6500",
+    "MPV 1387/2026 · UO 71905 · ação 00XO · subtítulo 6500",
+    "MPV 1388/2026 · UO 32265 · ação 00YN · subtítulo 6500",
+    "MPV 1388/2026 · UO 32265 · ação 00YO · subtítulo 6500",
+    "MPV 1389/2026 · UO 32265 · ação 00YN · subtítulo 6500",
+    "MPV 1389/2026 · UO 32265 · ação 00YO · subtítulo 6500",
+    "MPV 1390/2026 · UO 74101 · ação 0A81 · subtítulo 6500",
+    "MPV 1392/2026 · UO 55101 · ação 2798 · subtítulo 6510",
+    "MPV 1392/2026 · UO 84201 · ação 21BO · subtítulo 6503",
+    "MPV 1395/2026 · UO 32265 · ação 00YN · subtítulo 6500",
+    "MPV 1395/2026 · UO 32265 · ação 00YO · subtítulo 6500",
+    "MPV 1397/2026 · UO 71905 · ação 00XO · subtítulo 6500",
+    "MPV 1398/2026 · UO 53101 · ação 22BO · subtítulo 6500",
+    "MPV 1402/2026 · UO 44207 · ação 20WM · subtítulo 6505",
+    "MPV 1402/2026 · UO 55101 · ação 2792 · subtítulo 6509",
+    "MPV 1402/2026 · UO 84201 · ação 20UF · subtítulo 6500",
+    "MPV 1402/2026 · UO 84201 · ação 21BO · subtítulo 6503",
+    "MPV 1403/2026 · UO 32265 · ação 00YO · subtítulo 6500",
+    "MPV 1403/2026 · UO 32265 · ação 00YX · subtítulo 6500",
+    "MPV 1403/2026 · UO 32265 · ação 00YY · subtítulo 6500"
+  ],
   "medidas": [
     {
       "identificacao": "MPV 1403/2026",
@@ -39,61 +106,25 @@
             "00YX/6500",
             "00YY/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YO/6500",
+            "00YX/6500",
+            "00YY/6500"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 11012000000.0,
-            "empenhado": 2248432793.1,
-            "liquidado": 2040808829.64,
-            "pago": 1244174702.8,
-            "credito_no_ano": 45071000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 45071000000.0,
-            "acoes": 3,
-            "detalhe_acoes": [
-              {
-                "acao": "00YY",
-                "descricao": "Subvenção Econômica aos Produtores e Importadores de Óleo Diesel e suas Correntes (MP nº 1.391, de 21 de setembro de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 7395000000.0,
-                "credito_no_ano": 22795000000.0,
-                "fator": 0.3244,
-                "dotacao_inicial": 0.0,
-                "empenhado": 0.0,
-                "pago": 0.0
-              },
-              {
-                "acao": "00YO",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.363, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2417000000.0,
-                "credito_no_ano": 21076000000.0,
-                "fator": 0.1147,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2248432793.1,
-                "pago": 1244174702.8
-              },
-              {
-                "acao": "00YX",
-                "descricao": "Subvenção Econômica aos Produtores e às Cooperativas de Produtores de Biocombustíveis Destinados ao Consumo Final (Lei Complementar n° 235, de 27 de agosto de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 1200000000.0,
-                "credito_no_ano": 1200000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 0.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -115,24 +146,24 @@
       "encerrada": false,
       "sem_relator": true,
       "dias_para_prorrogacao": null,
-      "dias_para_urgencia": 75,
-      "dias_para_vigencia": 89,
-      "dias_para_emendas": -4,
+      "dias_para_urgencia": 74,
+      "dias_para_vigencia": 88,
+      "dias_para_emendas": -5,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 11012000000.0,
-        "credito_no_ano": 45071000000.0,
-        "empenhado": 2248432793.1,
-        "liquidado": 2040808829.64,
-        "pago": 1244174702.8,
-        "acoes": 3,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 20.4,
-        "pct_pago": 11.3
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 3,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -160,35 +191,23 @@
           "acoes_credito": [
             "20WM/6505"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "20WM/6505"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 7750000.0,
-            "empenhado": 190000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 7750000.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 7750000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "20WM",
-                "descricao": "Apoio à Criação, Gestão e Implementação das Unidades de Conservação Federais",
-                "modo": "exata",
-                "subtitulo": "6505",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 7750000.0,
-                "credito_no_ano": 7750000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 190000.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -199,35 +218,23 @@
           "acoes_credito": [
             "2792/6509"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "2792/6509"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 6600000.0,
-            "empenhado": 6599854.0,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 6600000.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 6600000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "2792",
-                "descricao": "Distribuição de Alimentos a Grupos Populacionais Tradicionais e Específicos e a Famílias em Situação de Insegurança Alimentar e Nutricional Advindas de Situações de Emergência ou Calamidade Pública",
-                "modo": "exata",
-                "subtitulo": "6509",
-                "subtitulo_desc": "Na Região Norte (Crédito Extraordinário)",
-                "valor_mp": 6600000.0,
-                "credito_no_ano": 6600000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 6599854.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -239,48 +246,24 @@
             "20UF/6500",
             "21BO/6503"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "20UF/6500",
+            "21BO/6503"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 10278340.0,
-            "empenhado": 3992546.07,
-            "liquidado": 200156.55,
-            "pago": 117002.4,
-            "credito_no_ano": 34303340.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 34303340.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "21BO",
-                "descricao": "Direitos Pluriétnicos Culturais e Sociais dos Povos Indígenas",
-                "modo": "exata",
-                "subtitulo": "6503",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 6598340.0,
-                "credito_no_ano": 30623340.0,
-                "fator": 0.2155,
-                "dotacao_inicial": 0.0,
-                "empenhado": 3992546.07,
-                "pago": 117002.4
-              },
-              {
-                "acao": "20UF",
-                "descricao": "Regularização Fundiária, Proteção e Gestão dos Territórios Indígenas",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 3680000.0,
-                "credito_no_ano": 3680000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 0.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -302,24 +285,24 @@
       "encerrada": false,
       "sem_relator": true,
       "dias_para_prorrogacao": null,
-      "dias_para_urgencia": 75,
-      "dias_para_vigencia": 89,
-      "dias_para_emendas": -4,
+      "dias_para_urgencia": 74,
+      "dias_para_vigencia": 88,
+      "dias_para_emendas": -5,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 24628340.0,
-        "credito_no_ano": 48653340.0,
-        "empenhado": 10782400.07,
-        "liquidado": 200156.55,
-        "pago": 117002.4,
-        "acoes": 4,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 43.8,
-        "pct_pago": 0.5
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 4,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -347,35 +330,23 @@
           "acoes_credito": [
             "22BO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "22BO/6500"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 300000000.0,
-            "empenhado": 254389197.99,
-            "liquidado": 130670180.1,
-            "pago": 127045970.43,
-            "credito_no_ano": 1450206078.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 1450206078.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "22BO",
-                "descricao": "Ações de Proteção e Defesa Civil",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 300000000.0,
-                "credito_no_ano": 1450206078.0,
-                "fator": 0.2069,
-                "dotacao_inicial": 0.0,
-                "empenhado": 254389197.99,
-                "pago": 127045970.43
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -396,25 +367,25 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": 8,
-      "dias_para_urgencia": -6,
-      "dias_para_vigencia": 68,
-      "dias_para_emendas": -45,
+      "dias_para_prorrogacao": 7,
+      "dias_para_urgencia": -7,
+      "dias_para_vigencia": 67,
+      "dias_para_emendas": -46,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 300000000.0,
-        "credito_no_ano": 1450206078.0,
-        "empenhado": 254389197.99,
-        "liquidado": 130670180.1,
-        "pago": 127045970.43,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 84.8,
-        "pct_pago": 42.3
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -442,37 +413,25 @@
           "acoes_credito": [
             "00XO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00XO/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 3050"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 6494296446.0,
-            "empenhado": 4683488307.03,
-            "liquidado": 4213815733.92,
-            "pago": 4213815733.92,
-            "credito_no_ano": 18494296446.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 18494296446.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00XO",
-                "descricao": "Financiamentos a Pessoas Físicas e Jurídicas de Direito Privado Exportadoras de Bens e Serviços, bem como seus Fornecedores, abrangidos pelo Plano Brasil Soberano",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 6494296446.0,
-                "credito_no_ano": 18494296446.0,
-                "fator": 0.3512,
-                "dotacao_inicial": 0.0,
-                "empenhado": 4683488307.03,
-                "pago": 4213815733.92
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -493,25 +452,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": 8,
-      "dias_para_urgencia": -6,
-      "dias_para_vigencia": 68,
-      "dias_para_emendas": -45,
+      "dias_para_prorrogacao": 7,
+      "dias_para_urgencia": -7,
+      "dias_para_vigencia": 67,
+      "dias_para_emendas": -46,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 6494296446.0,
-        "credito_no_ano": 18494296446.0,
-        "empenhado": 4683488307.03,
-        "liquidado": 4213815733.92,
-        "pago": 4213815733.92,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 72.1,
-        "pct_pago": 64.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -540,48 +499,24 @@
             "00YN/6500",
             "00YO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YN/6500",
+            "00YO/6500"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 7520000000.0,
-            "empenhado": 6946550038.2,
-            "liquidado": 6354765088.31,
-            "pago": 4114500222.65,
-            "credito_no_ano": 26497000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 26497000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00YO",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.363, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 6170000000.0,
-                "credito_no_ano": 21076000000.0,
-                "fator": 0.2928,
-                "dotacao_inicial": 0.0,
-                "empenhado": 5739689835.93,
-                "pago": 3176068645.53
-              },
-              {
-                "acao": "00YN",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Combustíveis Derivados de Petróleo (Medida Provisória nº 1.358 de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 1350000000.0,
-                "credito_no_ano": 5421000000.0,
-                "fator": 0.249,
-                "dotacao_inicial": 0.0,
-                "empenhado": 1206860202.27,
-                "pago": 938431577.12
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -602,25 +537,25 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": -4,
-      "dias_para_urgencia": -18,
-      "dias_para_vigencia": 56,
-      "dias_para_emendas": -57,
+      "dias_para_prorrogacao": -5,
+      "dias_para_urgencia": -19,
+      "dias_para_vigencia": 55,
+      "dias_para_emendas": -58,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 7520000000.0,
-        "credito_no_ano": 26497000000.0,
-        "empenhado": 6946550038.2,
-        "liquidado": 6354765088.31,
-        "pago": 4114500222.65,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 92.4,
-        "pct_pago": 54.7
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -648,35 +583,23 @@
           "acoes_credito": [
             "2798/6510"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "2798/6510"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 40264400.0,
-            "empenhado": 40239568.94,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 53494400.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 53494400.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "2798",
-                "descricao": "Aquisição e Distribuição de Alimentos da Agricultura Familiar para Promoção da Segurança Alimentar e Nutricional",
-                "modo": "exata",
-                "subtitulo": "6510",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 40264400.0,
-                "credito_no_ano": 53494400.0,
-                "fator": 0.7527,
-                "dotacao_inicial": 0.0,
-                "empenhado": 40239568.94,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -687,35 +610,23 @@
           "acoes_credito": [
             "21BO/6503"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "21BO/6503"
+          ],
           "qualificadores": [],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 24025000.0,
-            "empenhado": 14537128.93,
-            "liquidado": 728783.45,
-            "pago": 426013.6,
-            "credito_no_ano": 30623340.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 30623340.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "21BO",
-                "descricao": "Direitos Pluriétnicos Culturais e Sociais dos Povos Indígenas",
-                "modo": "exata",
-                "subtitulo": "6503",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 24025000.0,
-                "credito_no_ano": 30623340.0,
-                "fator": 0.7845,
-                "dotacao_inicial": 0.0,
-                "empenhado": 14537128.93,
-                "pago": 426013.6
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -736,25 +647,25 @@
       "numero_camara": null,
       "mensagem": null,
       "publicacao_dou": null,
-      "dias_para_prorrogacao": -21,
+      "dias_para_prorrogacao": -22,
       "dias_para_urgencia": null,
-      "dias_para_vigencia": 80,
-      "dias_para_emendas": -59,
+      "dias_para_vigencia": 79,
+      "dias_para_emendas": -60,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 64289400.0,
-        "credito_no_ano": 84117740.0,
-        "empenhado": 54776697.87,
-        "liquidado": 728783.45,
-        "pago": 426013.6,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 85.2,
-        "pct_pago": 0.7
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -782,37 +693,25 @@
           "acoes_credito": [
             "0A81/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "0A81/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 375000000.0,
-            "empenhado": 375000000.0,
-            "liquidado": 375000000.0,
-            "pago": 375000000.0,
-            "credito_no_ano": 375000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 375000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "0A81",
-                "descricao": "Financiamento de Operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF (Lei nº 10.186, de 2001)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 375000000.0,
-                "credito_no_ano": 375000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 375000000.0,
-                "pago": 375000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -833,25 +732,25 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -34,
-      "dias_para_urgencia": -48,
-      "dias_para_vigencia": 26,
-      "dias_para_emendas": -87,
+      "dias_para_prorrogacao": -35,
+      "dias_para_urgencia": -49,
+      "dias_para_vigencia": 25,
+      "dias_para_emendas": -88,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 375000000.0,
-        "credito_no_ano": 375000000.0,
-        "empenhado": 375000000.0,
-        "liquidado": 375000000.0,
-        "pago": 375000000.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 100.0
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -880,50 +779,26 @@
             "00YN/6500",
             "00YO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YN/6500",
+            "00YO/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 6605000000.0,
-            "empenhado": 6108137345.78,
-            "liquidado": 5580821582.19,
-            "pago": 3580003048.69,
-            "credito_no_ano": 26497000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 26497000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00YO",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.363, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 5607000000.0,
-                "credito_no_ano": 21076000000.0,
-                "fator": 0.266,
-                "dotacao_inicial": 0.0,
-                "empenhado": 5215954766.62,
-                "pago": 2886258816.13
-              },
-              {
-                "acao": "00YN",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Combustíveis Derivados de Petróleo (Medida Provisória nº 1.358 de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 998000000.0,
-                "credito_no_ano": 5421000000.0,
-                "fator": 0.1841,
-                "dotacao_inicial": 0.0,
-                "empenhado": 892182579.16,
-                "pago": 693744232.56
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -944,25 +819,25 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": false,
-      "dias_para_prorrogacao": -34,
-      "dias_para_urgencia": -48,
-      "dias_para_vigencia": 26,
-      "dias_para_emendas": -87,
+      "dias_para_prorrogacao": -35,
+      "dias_para_urgencia": -49,
+      "dias_para_vigencia": 25,
+      "dias_para_emendas": -88,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 6605000000.0,
-        "credito_no_ano": 26497000000.0,
-        "empenhado": 6108137345.78,
-        "liquidado": 5580821582.19,
-        "pago": 3580003048.69,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 92.5,
-        "pct_pago": 54.2
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -991,51 +866,27 @@
             "00YN/6500",
             "00YO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YN/6500",
+            "00YO/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000",
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 3152000000.0,
-            "empenhado": 2910399890.93,
-            "liquidado": 2663724734.86,
-            "pago": 1730747991.6,
-            "credito_no_ano": 26497000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 26497000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00YO",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.363, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2552000000.0,
-                "credito_no_ano": 21076000000.0,
-                "fator": 0.1211,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2374017578.81,
-                "pago": 1313667290.66
-              },
-              {
-                "acao": "00YN",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Combustíveis Derivados de Petróleo (Medida Provisória nº 1.358 de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 600000000.0,
-                "credito_no_ano": 5421000000.0,
-                "fator": 0.1107,
-                "dotacao_inicial": 0.0,
-                "empenhado": 536382312.12,
-                "pago": 417080700.94
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1056,25 +907,25 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -49,
-      "dias_para_urgencia": -63,
-      "dias_para_vigencia": 11,
-      "dias_para_emendas": -102,
+      "dias_para_prorrogacao": -50,
+      "dias_para_urgencia": -64,
+      "dias_para_vigencia": 10,
+      "dias_para_emendas": -103,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 3152000000.0,
-        "credito_no_ano": 26497000000.0,
-        "empenhado": 2910399890.93,
-        "liquidado": 2663724734.86,
-        "pago": 1730747991.6,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 92.3,
-        "pct_pago": 54.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1102,37 +953,25 @@
           "acoes_credito": [
             "00XO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00XO/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 3050"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 7000000000.0,
-            "empenhado": 5048186269.57,
-            "liquidado": 4541940821.88,
-            "pago": 4541940821.88,
-            "credito_no_ano": 18494296446.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 18494296446.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00XO",
-                "descricao": "Financiamentos a Pessoas Físicas e Jurídicas de Direito Privado Exportadoras de Bens e Serviços, bem como seus Fornecedores, abrangidos pelo Plano Brasil Soberano",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 7000000000.0,
-                "credito_no_ano": 18494296446.0,
-                "fator": 0.3785,
-                "dotacao_inicial": 0.0,
-                "empenhado": 5048186269.57,
-                "pago": 4541940821.88
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1153,25 +992,25 @@
       "vigente": true,
       "encerrada": false,
       "sem_relator": true,
-      "dias_para_prorrogacao": -49,
-      "dias_para_urgencia": -63,
-      "dias_para_vigencia": 11,
-      "dias_para_emendas": -102,
+      "dias_para_prorrogacao": -50,
+      "dias_para_urgencia": -64,
+      "dias_para_vigencia": 10,
+      "dias_para_emendas": -103,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 7000000000.0,
-        "credito_no_ano": 18494296446.0,
-        "empenhado": 5048186269.57,
-        "liquidado": 4541940821.88,
-        "pago": 4541940821.88,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 72.1,
-        "pct_pago": 64.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1186,7 +1025,7 @@
       "emendas_inicio": "2026-08-13",
       "emendas_fim": "2026-08-19",
       "emendas_total": 0,
-      "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+      "situacao": "SEM EFICÁCIA",
       "norma": null,
       "codigo_materia": "175457",
       "url_materia": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175457",
@@ -1199,37 +1038,25 @@
           "acoes_credito": [
             "00VE/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00VE/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 3 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 750000000.0,
-            "empenhado": 750000000.0,
-            "liquidado": 750000000.0,
-            "pago": 750000000.0,
-            "credito_no_ano": 750000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 750000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00VE",
-                "descricao": "Integralização de cotas do Fundo Garantidor da Habitação Popular - FGHab",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 750000000.0,
-                "credito_no_ano": 750000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 750000000.0,
-                "pago": 750000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -1241,50 +1068,26 @@
             "00ED/6500",
             "00EE/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00ED/6500",
+            "00EE/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 2750000000.0,
-            "empenhado": 2750000000.0,
-            "liquidado": 2750000000.0,
-            "pago": 2750000000.0,
-            "credito_no_ano": 4750000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 4750000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00ED",
-                "descricao": "Integralização de cotas do Fundo Garantidor para Investimentos - FGI no âmbito do Programa Emergencial de Acesso a Crédito - PEAC-FGI",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2000000000.0,
-                "credito_no_ano": 4000000000.0,
-                "fator": 0.5,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2000000000.0,
-                "pago": 2000000000.0
-              },
-              {
-                "acao": "00EE",
-                "descricao": "Integralização de Cotas no Fundo Garantidor de Operações (FGO) para o Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte (Pronampe)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 750000000.0,
-                "credito_no_ano": 750000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 750000000.0,
-                "pago": 750000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1303,27 +1106,27 @@
       "mensagem": "MSG 703/2026",
       "publicacao_dou": "2026-08-13",
       "vigente": false,
-      "encerrada": false,
+      "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -61,
-      "dias_para_urgencia": -75,
-      "dias_para_vigencia": -1,
-      "dias_para_emendas": -114,
+      "dias_para_prorrogacao": -62,
+      "dias_para_urgencia": -76,
+      "dias_para_vigencia": -2,
+      "dias_para_emendas": -115,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 3500000000.0,
-        "credito_no_ano": 5500000000.0,
-        "empenhado": 3500000000.0,
-        "liquidado": 3500000000.0,
-        "pago": 3500000000.0,
-        "acoes": 3,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 100.0
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 3,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1351,37 +1154,25 @@
           "acoes_credito": [
             "2130/6502"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "2130/6502"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 849786560.0,
-            "empenhado": 320083635.0,
-            "liquidado": 115820582.0,
-            "pago": 99061863.0,
-            "credito_no_ano": 849786560.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 849786560.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "2130",
-                "descricao": "Formação de Estoques Públicos - AGF",
-                "modo": "exata",
-                "subtitulo": "6502",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 849786560.0,
-                "credito_no_ano": 849786560.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 320083635.0,
-                "pago": 99061863.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -1393,50 +1184,26 @@
             "2792/6508",
             "2798/6510"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "2792/6508",
+            "2798/6510"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 75199400.0,
-            "empenhado": 70587084.06,
-            "liquidado": 19890982.0,
-            "pago": 19846670.0,
-            "credito_no_ano": 115463800.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 115463800.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "2792",
-                "descricao": "Distribuição de Alimentos a Grupos Populacionais Tradicionais e Específicos e a Famílias em Situação de Insegurança Alimentar e Nutricional Advindas de Situações de Emergência ou Calamidade Pública",
-                "modo": "exata",
-                "subtitulo": "6508",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 61969400.0,
-                "credito_no_ano": 61969400.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 57365243.0,
-                "pago": 19846670.0
-              },
-              {
-                "acao": "2798",
-                "descricao": "Aquisição e Distribuição de Alimentos da Agricultura Familiar para Promoção da Segurança Alimentar e Nutricional",
-                "modo": "exata",
-                "subtitulo": "6510",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 13230000.0,
-                "credito_no_ano": 53494400.0,
-                "fator": 0.2473,
-                "dotacao_inicial": 0.0,
-                "empenhado": 13221841.06,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1457,25 +1224,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -61,
-      "dias_para_urgencia": -75,
-      "dias_para_vigencia": -1,
-      "dias_para_emendas": -114,
+      "dias_para_prorrogacao": -62,
+      "dias_para_urgencia": -76,
+      "dias_para_vigencia": -2,
+      "dias_para_emendas": -115,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 924985960.0,
-        "credito_no_ano": 965250360.0,
-        "empenhado": 390670719.06,
-        "liquidado": 135711564.0,
-        "pago": 118908533.0,
-        "acoes": 3,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 42.2,
-        "pct_pago": 12.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 3,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1503,37 +1270,25 @@
           "acoes_credito": [
             "22BO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "22BO/6500"
+          ],
           "qualificadores": [
             "4-INV · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 360000000.0,
-            "empenhado": 305267037.59,
-            "liquidado": 156804216.12,
-            "pago": 152455164.51,
-            "credito_no_ano": 1450206078.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 1450206078.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "22BO",
-                "descricao": "Ações de Proteção e Defesa Civil",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 360000000.0,
-                "credito_no_ano": 1450206078.0,
-                "fator": 0.2482,
-                "dotacao_inicial": 0.0,
-                "empenhado": 305267037.59,
-                "pago": 152455164.51
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1554,25 +1309,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -61,
-      "dias_para_urgencia": -75,
-      "dias_para_vigencia": -1,
-      "dias_para_emendas": -114,
+      "dias_para_prorrogacao": -62,
+      "dias_para_urgencia": -76,
+      "dias_para_vigencia": -2,
+      "dias_para_emendas": -115,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 360000000.0,
-        "credito_no_ano": 1450206078.0,
-        "empenhado": 305267037.59,
-        "liquidado": 156804216.12,
-        "pago": 152455164.51,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 84.8,
-        "pct_pago": 42.3
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1601,50 +1356,26 @@
             "00YN/6500",
             "00YO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YN/6500",
+            "00YO/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 3473000000.0,
-            "empenhado": 3185679965.05,
-            "liquidado": 2937243037.41,
-            "pago": 2011966785.05,
-            "credito_no_ano": 26497000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 26497000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00YO",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.363, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2230000000.0,
-                "credito_no_ano": 21076000000.0,
-                "fator": 0.1058,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2074474608.45,
-                "pago": 1147914599.6
-              },
-              {
-                "acao": "00YN",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Combustíveis Derivados de Petróleo (Medida Provisória nº 1.358 de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 1243000000.0,
-                "credito_no_ano": 5421000000.0,
-                "fator": 0.2293,
-                "dotacao_inicial": 0.0,
-                "empenhado": 1111205356.61,
-                "pago": 864052185.45
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1665,25 +1396,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -74,
-      "dias_para_urgencia": -88,
-      "dias_para_vigencia": -14,
-      "dias_para_emendas": -123,
+      "dias_para_prorrogacao": -75,
+      "dias_para_urgencia": -89,
+      "dias_para_vigencia": -15,
+      "dias_para_emendas": -124,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 3473000000.0,
-        "credito_no_ano": 26497000000.0,
-        "empenhado": 3185679965.05,
-        "liquidado": 2937243037.41,
-        "pago": 2011966785.05,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 91.7,
-        "pct_pago": 57.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1712,50 +1443,26 @@
             "00YN/6500",
             "00YO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YN/6500",
+            "00YO/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 3330000000.0,
-            "empenhado": 3053124850.94,
-            "liquidado": 2816449967.58,
-            "pago": 1936011248.21,
-            "credito_no_ano": 26497000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 26497000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00YO",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.363, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2100000000.0,
-                "credito_no_ano": 21076000000.0,
-                "fator": 0.0996,
-                "dotacao_inicial": 0.0,
-                "empenhado": 1953541111.09,
-                "pago": 1080995811.28
-              },
-              {
-                "acao": "00YN",
-                "descricao": "Subvenção Econômica à Produção e à Importação de Combustíveis Derivados de Petróleo (Medida Provisória nº 1.358 de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 1230000000.0,
-                "credito_no_ano": 5421000000.0,
-                "fator": 0.2269,
-                "dotacao_inicial": 0.0,
-                "empenhado": 1099583739.85,
-                "pago": 855015436.93
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1776,25 +1483,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -82,
-      "dias_para_urgencia": -96,
-      "dias_para_vigencia": -22,
-      "dias_para_emendas": -123,
+      "dias_para_prorrogacao": -83,
+      "dias_para_urgencia": -97,
+      "dias_para_vigencia": -23,
+      "dias_para_emendas": -124,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 3330000000.0,
-        "credito_no_ano": 26497000000.0,
-        "empenhado": 3053124850.94,
-        "liquidado": 2816449967.58,
-        "pago": 1936011248.21,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 91.7,
-        "pct_pago": 58.1
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1822,37 +1529,25 @@
           "acoes_credito": [
             "00XK/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00XK/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 1 · fonte 3049"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 547000000.0,
-            "empenhado": 547000000.0,
-            "liquidado": 402539259.0,
-            "pago": 402539259.0,
-            "credito_no_ano": 547000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 547000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00XK",
-                "descricao": "Ressarcimento aos Beneficiários do Regime Geral de Previdência Social por Descontos Indevidos",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 547000000.0,
-                "credito_no_ano": 547000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 547000000.0,
-                "pago": 402539259.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -1873,25 +1568,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -84,
-      "dias_para_urgencia": -98,
-      "dias_para_vigencia": -24,
-      "dias_para_emendas": -123,
+      "dias_para_prorrogacao": -85,
+      "dias_para_urgencia": -99,
+      "dias_para_vigencia": -25,
+      "dias_para_emendas": -124,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 547000000.0,
-        "credito_no_ano": 547000000.0,
-        "empenhado": 547000000.0,
-        "liquidado": 402539259.0,
-        "pago": 402539259.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 73.6
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -1919,37 +1614,25 @@
           "acoes_credito": [
             "00YJ/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YJ/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 270000000.0,
-            "empenhado": 269086916.0,
-            "liquidado": 116079538.0,
-            "pago": 107317201.0,
-            "credito_no_ano": 270000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 270000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00YJ",
-                "descricao": "Subvenção econômica aos produtores independentes de Cana-de-Açúcar da Região Nordeste (MP nº 1.374, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Na Região Nordeste (Crédito Extraordinário)",
-                "valor_mp": 270000000.0,
-                "credito_no_ano": 270000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 269086916.0,
-                "pago": 107317201.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -1960,37 +1643,25 @@
           "acoes_credito": [
             "00Y2/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00Y2/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 15000000.0,
-            "empenhado": 15000000.0,
-            "liquidado": 15000000.0,
-            "pago": 15000000.0,
-            "credito_no_ano": 15000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 15000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00Y2",
-                "descricao": "Contribuição Voluntária à Corte Interamericana de Direitos Humanos (CIDH)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Exterior (Crédito Extraordinário)",
-                "valor_mp": 15000000.0,
-                "credito_no_ano": 15000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 15000000.0,
-                "pago": 15000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -2002,50 +1673,26 @@
             "00YG/6500",
             "00YH/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YG/6500",
+            "00YH/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 4000000000.0,
-            "empenhado": 4000000000.0,
-            "liquidado": 1178264583.0,
-            "pago": 1178264583.0,
-            "credito_no_ano": 4000000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 4000000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00YH",
-                "descricao": "Financiamento a Beneficiários do Programa Desenrola Adimplentes",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 3000000000.0,
-                "credito_no_ano": 3000000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 3000000000.0,
-                "pago": 195690109.0
-              },
-              {
-                "acao": "00YG",
-                "descricao": "Financiamento a Beneficiários Adimplentes do Fundo de Financiamento Estudantil – Fies",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 1000000000.0,
-                "credito_no_ano": 1000000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 1000000000.0,
-                "pago": 982574474.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -2056,37 +1703,25 @@
           "acoes_credito": [
             "00YI/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YI/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 3050"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 9000000000.0,
-            "empenhado": 9000000000.0,
-            "liquidado": 1000000000.0,
-            "pago": 1000000000.0,
-            "credito_no_ano": 9000000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 9000000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00YI",
-                "descricao": "Financiamento de Projetos de Desenvolvimento Tecnológico de Produtores Rurais",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 9000000000.0,
-                "credito_no_ano": 9000000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 9000000000.0,
-                "pago": 1000000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2107,25 +1742,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -89,
-      "dias_para_urgencia": -103,
-      "dias_para_vigencia": -29,
-      "dias_para_emendas": -126,
+      "dias_para_prorrogacao": -90,
+      "dias_para_urgencia": -104,
+      "dias_para_vigencia": -30,
+      "dias_para_emendas": -127,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 13285000000.0,
-        "credito_no_ano": 13285000000.0,
-        "empenhado": 13284086916.0,
-        "liquidado": 2309344121.0,
-        "pago": 2300581784.0,
-        "acoes": 5,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 17.3
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 5,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2153,37 +1788,25 @@
           "acoes_credito": [
             "00Y3/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00Y3/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 550000000.0,
-            "empenhado": 550000000.0,
-            "liquidado": 348457708.0,
-            "pago": 348457708.0,
-            "credito_no_ano": 550000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 550000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00Y3",
-                "descricao": "Subvenção Econômica à Importação de Óleo Diesel de Uso Rodoviário (Medida Provisória nº 1.349, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 550000000.0,
-                "credito_no_ano": 550000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 550000000.0,
-                "pago": 348457708.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2204,25 +1827,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -106,
-      "dias_para_urgencia": -120,
-      "dias_para_vigencia": -46,
-      "dias_para_emendas": -158,
+      "dias_para_prorrogacao": -107,
+      "dias_para_urgencia": -121,
+      "dias_para_vigencia": -47,
+      "dias_para_emendas": -159,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 550000000.0,
-        "credito_no_ano": 550000000.0,
-        "empenhado": 550000000.0,
-        "liquidado": 348457708.0,
-        "pago": 348457708.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 63.4
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2250,37 +1873,25 @@
           "acoes_credito": [
             "00ED/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00ED/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 2000000000.0,
-            "empenhado": 2000000000.0,
-            "liquidado": 2000000000.0,
-            "pago": 2000000000.0,
-            "credito_no_ano": 4000000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 4000000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00ED",
-                "descricao": "Integralização de cotas do Fundo Garantidor para Investimentos - FGI no âmbito do Programa Emergencial de Acesso a Crédito - PEAC-FGI",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2000000000.0,
-                "credito_no_ano": 4000000000.0,
-                "fator": 0.5,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2000000000.0,
-                "pago": 2000000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2301,25 +1912,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -112,
-      "dias_para_urgencia": -126,
-      "dias_para_vigencia": -52,
-      "dias_para_emendas": -164,
+      "dias_para_prorrogacao": -113,
+      "dias_para_urgencia": -127,
+      "dias_para_vigencia": -53,
+      "dias_para_emendas": -165,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 2000000000.0,
-        "credito_no_ano": 4000000000.0,
-        "empenhado": 2000000000.0,
-        "liquidado": 2000000000.0,
-        "pago": 2000000000.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 100.0
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2347,37 +1958,25 @@
           "acoes_credito": [
             "00X8/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00X8/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 8000000000.0,
-            "empenhado": 8000000000.0,
-            "liquidado": 8000000000.0,
-            "pago": 8000000000.0,
-            "credito_no_ano": 8000000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 8000000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00X8",
-                "descricao": "Apoio financeiro reembolsável mediante concessão de empréstimo a Empresas prestadoras de Serviços Aéreos Regulares no Mercado Brasileiro",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 8000000000.0,
-                "credito_no_ano": 8000000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 8000000000.0,
-                "pago": 8000000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2398,25 +1997,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -116,
-      "dias_para_urgencia": -130,
-      "dias_para_vigencia": -56,
-      "dias_para_emendas": -169,
+      "dias_para_prorrogacao": -117,
+      "dias_para_urgencia": -131,
+      "dias_para_vigencia": -57,
+      "dias_para_emendas": -170,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 8000000000.0,
-        "credito_no_ano": 8000000000.0,
-        "empenhado": 8000000000.0,
-        "liquidado": 8000000000.0,
-        "pago": 8000000000.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 100.0
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2445,50 +2044,26 @@
             "214M/6504",
             "214N/6502"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "214M/6504",
+            "214N/6502"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3070"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 194417722.0,
-            "empenhado": 194417722.0,
-            "liquidado": 123586117.0,
-            "pago": 107319234.0,
-            "credito_no_ano": 194417722.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 194417722.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "214M",
-                "descricao": "Prevenção e Controle de Incêndios Florestais nas Áreas Federais Prioritárias",
-                "modo": "exata",
-                "subtitulo": "6504",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário - ADPF 743 e 760)",
-                "valor_mp": 149274818.0,
-                "credito_no_ano": 149274818.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 149274818.0,
-                "pago": 70501759.0
-              },
-              {
-                "acao": "214N",
-                "descricao": "Controle e Fiscalização Ambiental",
-                "modo": "exata",
-                "subtitulo": "6502",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário - ADPF 743 e 760)",
-                "valor_mp": 45142904.0,
-                "credito_no_ano": 45142904.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 45142904.0,
-                "pago": 36817475.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -2499,37 +2074,25 @@
           "acoes_credito": [
             "214P/6504"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "214P/6504"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3038"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 143065710.0,
-            "empenhado": 142432380.0,
-            "liquidado": 108422106.0,
-            "pago": 105174115.0,
-            "credito_no_ano": 143065710.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 143065710.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "214P",
-                "descricao": "Fiscalização Ambiental e Prevenção e Combate a Incêndios Florestais",
-                "modo": "exata",
-                "subtitulo": "6504",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário - ADPF 743 e 760)",
-                "valor_mp": 143065710.0,
-                "credito_no_ano": 143065710.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 142432380.0,
-                "pago": 105174115.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2550,25 +2113,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -120,
-      "dias_para_urgencia": -134,
-      "dias_para_vigencia": -60,
-      "dias_para_emendas": -172,
+      "dias_para_prorrogacao": -121,
+      "dias_para_urgencia": -135,
+      "dias_para_vigencia": -61,
+      "dias_para_emendas": -173,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 337483432.0,
-        "credito_no_ano": 337483432.0,
-        "empenhado": 336850102.0,
-        "liquidado": 232008223.0,
-        "pago": 212493349.0,
-        "acoes": 3,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 99.8,
-        "pct_pago": 63.0
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 3,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2596,37 +2159,25 @@
           "acoes_credito": [
             "00Y8/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00Y8/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 1000000000.0,
-            "empenhado": 661453662.0,
-            "liquidado": 661453662.0,
-            "pago": 661453662.0,
-            "credito_no_ano": 661453662.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 661453662.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00Y8",
-                "descricao": "Financiamento Destinado a Capital de Giro aos Prestadores de Serviços Aéreos Regulares",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 1000000000.0,
-                "credito_no_ano": 661453662.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 661453662.0,
-                "pago": 661453662.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2647,25 +2198,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -127,
-      "dias_para_urgencia": -141,
-      "dias_para_vigencia": -67,
-      "dias_para_emendas": -179,
+      "dias_para_prorrogacao": -128,
+      "dias_para_urgencia": -142,
+      "dias_para_vigencia": -68,
+      "dias_para_emendas": -180,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 1000000000.0,
-        "credito_no_ano": 661453662.0,
-        "empenhado": 661453662.0,
-        "liquidado": 661453662.0,
-        "pago": 661453662.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 66.1,
-        "pct_pago": 66.1
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2694,50 +2245,26 @@
             "20GD/6510",
             "2798/6509"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "20GD/6510",
+            "2798/6509"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 49200000.0,
-            "empenhado": 49200000.0,
-            "liquidado": 27205424.0,
-            "pago": 26055688.0,
-            "credito_no_ano": 49200000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 49200000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "2798",
-                "descricao": "Aquisição e Distribuição de Alimentos da Agricultura Familiar para Promoção da Segurança Alimentar e Nutricional",
-                "modo": "exata",
-                "subtitulo": "6509",
-                "subtitulo_desc": "Na Região Nordeste (Crédito Extraordinário)",
-                "valor_mp": 40000000.0,
-                "credito_no_ano": 40000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 40000000.0,
-                "pago": 16860888.0
-              },
-              {
-                "acao": "20GD",
-                "descricao": "Inclusão Produtiva Rural",
-                "modo": "exata",
-                "subtitulo": "6510",
-                "subtitulo_desc": "Na Região Nordeste (Crédito Extraordinário)",
-                "valor_mp": 9200000.0,
-                "credito_no_ano": 9200000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 9200000.0,
-                "pago": 9194800.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2758,25 +2285,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -133,
-      "dias_para_urgencia": -147,
-      "dias_para_vigencia": -73,
-      "dias_para_emendas": -186,
+      "dias_para_prorrogacao": -134,
+      "dias_para_urgencia": -148,
+      "dias_para_vigencia": -74,
+      "dias_para_emendas": -187,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 49200000.0,
-        "credito_no_ano": 49200000.0,
-        "empenhado": 49200000.0,
-        "liquidado": 27205424.0,
-        "pago": 26055688.0,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 53.0
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2804,37 +2331,25 @@
           "acoes_credito": [
             "00YA/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00YA/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 30000000000.0,
-            "empenhado": 30000000000.0,
-            "liquidado": 30000000000.0,
-            "pago": 30000000000.0,
-            "credito_no_ano": 30000000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 30000000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00YA",
-                "descricao": "Financiamento a Profissionais de Transporte Remunerado Privado Individual de Passageiros, Taxistas e Cooperativas de Taxistas, para Aquisição de Veículos Automotores Novos",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 30000000000.0,
-                "credito_no_ano": 30000000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 30000000000.0,
-                "pago": 30000000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2855,25 +2370,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -140,
-      "dias_para_urgencia": -154,
-      "dias_para_vigencia": -80,
-      "dias_para_emendas": -193,
+      "dias_para_prorrogacao": -141,
+      "dias_para_urgencia": -155,
+      "dias_para_vigencia": -81,
+      "dias_para_emendas": -194,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 30000000000.0,
-        "credito_no_ano": 30000000000.0,
-        "empenhado": 30000000000.0,
-        "liquidado": 30000000000.0,
-        "pago": 30000000000.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 100.0
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2901,37 +2416,25 @@
           "acoes_credito": [
             "00XZ/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00XZ/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 75344207.0,
-            "empenhado": 75344204.31,
-            "liquidado": 73771602.34,
-            "pago": 73771602.34,
-            "credito_no_ano": 111856207.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 111856207.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00XZ",
-                "descricao": "Apoio Financeiro às Famílias Residentes nos Municípios da Zona da Mata (MG) em Decorrência de Eventos Climáticos (MP nº 1.338, de 6 de março de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 75344207.0,
-                "credito_no_ano": 111856207.0,
-                "fator": 0.6736,
-                "dotacao_inicial": 0.0,
-                "empenhado": 75344204.31,
-                "pago": 73771602.34
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -2952,25 +2455,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -130,
-      "dias_para_urgencia": -160,
-      "dias_para_vigencia": -70,
-      "dias_para_emendas": -199,
+      "dias_para_prorrogacao": -131,
+      "dias_para_urgencia": -161,
+      "dias_para_vigencia": -71,
+      "dias_para_emendas": -200,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 75344207.0,
-        "credito_no_ano": 111856207.0,
-        "empenhado": 75344204.31,
-        "liquidado": 73771602.34,
-        "pago": 73771602.34,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 97.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -2998,37 +2501,25 @@
           "acoes_credito": [
             "22BO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "22BO/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 305000000.0,
-            "empenhado": 258629017.95,
-            "liquidado": 132848016.44,
-            "pago": 129163403.27,
-            "credito_no_ano": 1450206078.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 1450206078.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "22BO",
-                "descricao": "Ações de Proteção e Defesa Civil",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 305000000.0,
-                "credito_no_ano": 1450206078.0,
-                "fator": 0.2103,
-                "dotacao_inicial": 0.0,
-                "empenhado": 258629017.95,
-                "pago": 129163403.27
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3049,25 +2540,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -162,
-      "dias_para_urgencia": -176,
-      "dias_para_vigencia": -102,
-      "dias_para_emendas": -214,
+      "dias_para_prorrogacao": -163,
+      "dias_para_urgencia": -177,
+      "dias_para_vigencia": -103,
+      "dias_para_emendas": -215,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 305000000.0,
-        "credito_no_ano": 1450206078.0,
-        "empenhado": 258629017.95,
-        "liquidado": 132848016.44,
-        "pago": 129163403.27,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 84.8,
-        "pct_pago": 42.3
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3096,50 +2587,26 @@
             "00ED/6500",
             "00Y7/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00ED/6500",
+            "00Y7/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 2 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 2500000000.0,
-            "empenhado": 2500000000.0,
-            "liquidado": 2500000000.0,
-            "pago": 2500000000.0,
-            "credito_no_ano": 4500000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 4500000000.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "00ED",
-                "descricao": "Integralização de cotas do Fundo Garantidor para Investimentos - FGI no âmbito do Programa Emergencial de Acesso a Crédito - PEAC-FGI",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 2000000000.0,
-                "credito_no_ano": 4000000000.0,
-                "fator": 0.5,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2000000000.0,
-                "pago": 2000000000.0
-              },
-              {
-                "acao": "00Y7",
-                "descricao": "Integralização de Cotas do Fundo Garantidor de Operações de Comércio Exterior - FGCE",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 500000000.0,
-                "credito_no_ano": 500000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 500000000.0,
-                "pago": 500000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -3150,37 +2617,25 @@
           "acoes_credito": [
             "00Y6/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00Y6/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 1000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 14500000000.0,
-            "empenhado": 14500000000.0,
-            "liquidado": 12528807482.0,
-            "pago": 12528807482.0,
-            "credito_no_ano": 14500000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 14500000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00Y6",
-                "descricao": "Financiamento a Pessoas Físicas e Jurídicas de Direito Privado para Aquisição de Caminhões e Caminhões tratores Novos ou Seminovos, bem como de Ônibus, Micro ônibus e Implementos Rodoviários Novos, para Renovação de Frota",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 14500000000.0,
-                "credito_no_ano": 14500000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 14500000000.0,
-                "pago": 12528807482.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3201,25 +2656,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -166,
-      "dias_para_urgencia": -180,
-      "dias_para_vigencia": -106,
-      "dias_para_emendas": -219,
+      "dias_para_prorrogacao": -167,
+      "dias_para_urgencia": -181,
+      "dias_para_vigencia": -107,
+      "dias_para_emendas": -220,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 17000000000.0,
-        "credito_no_ano": 19000000000.0,
-        "empenhado": 17000000000.0,
-        "liquidado": 15028807482.0,
-        "pago": 15028807482.0,
-        "acoes": 3,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 88.4
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 3,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3247,37 +2702,25 @@
           "acoes_credito": [
             "00XO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00XO/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 3050"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 5000000000.0,
-            "empenhado": 3605847335.41,
-            "liquidado": 3244243444.2,
-            "pago": 3244243444.2,
-            "credito_no_ano": 18494296446.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 18494296446.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00XO",
-                "descricao": "Financiamentos a Pessoas Físicas e Jurídicas de Direito Privado Exportadoras de Bens e Serviços, bem como seus Fornecedores, abrangidos pelo Plano Brasil Soberano",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 5000000000.0,
-                "credito_no_ano": 18494296446.0,
-                "fator": 0.2704,
-                "dotacao_inicial": 0.0,
-                "empenhado": 3605847335.41,
-                "pago": 3244243444.2
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3298,25 +2741,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -167,
-      "dias_para_urgencia": -181,
-      "dias_para_vigencia": -107,
-      "dias_para_emendas": -220,
+      "dias_para_prorrogacao": -168,
+      "dias_para_urgencia": -182,
+      "dias_para_vigencia": -108,
+      "dias_para_emendas": -221,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 5000000000.0,
-        "credito_no_ano": 18494296446.0,
-        "empenhado": 3605847335.41,
-        "liquidado": 3244243444.2,
-        "pago": 3244243444.2,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 72.1,
-        "pct_pago": 64.9
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3344,37 +2787,25 @@
           "acoes_credito": [
             "00Y4/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00Y4/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 330000000.0,
-            "empenhado": 330000000.0,
-            "liquidado": 57542440.0,
-            "pago": 57542440.0,
-            "credito_no_ano": 330000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 330000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00Y4",
-                "descricao": "Subvenção Econômica à Importação de Gás Liquefeito de Petróleo - GLP (Medida Provisória nº 1.349, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 330000000.0,
-                "credito_no_ano": 330000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 330000000.0,
-                "pago": 57542440.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3395,25 +2826,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -168,
-      "dias_para_urgencia": -182,
-      "dias_para_vigencia": -108,
-      "dias_para_emendas": -221,
+      "dias_para_prorrogacao": -169,
+      "dias_para_urgencia": -183,
+      "dias_para_vigencia": -109,
+      "dias_para_emendas": -222,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 330000000.0,
-        "credito_no_ano": 330000000.0,
-        "empenhado": 330000000.0,
-        "liquidado": 57542440.0,
-        "pago": 57542440.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 100.0,
-        "pct_pago": 17.4
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3441,37 +2872,25 @@
           "acoes_credito": [
             "22BO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "22BO/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 285000000.0,
-            "empenhado": 241669738.09,
-            "liquidado": 124136671.1,
-            "pago": 120693671.91,
-            "credito_no_ano": 1450206078.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 1450206078.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "22BO",
-                "descricao": "Ações de Proteção e Defesa Civil",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 285000000.0,
-                "credito_no_ano": 1450206078.0,
-                "fator": 0.1965,
-                "dotacao_inicial": 0.0,
-                "empenhado": 241669738.09,
-                "pago": 120693671.91
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3492,25 +2911,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -200,
-      "dias_para_urgencia": -214,
-      "dias_para_vigencia": -140,
-      "dias_para_emendas": -249,
+      "dias_para_prorrogacao": -201,
+      "dias_para_urgencia": -215,
+      "dias_para_vigencia": -141,
+      "dias_para_emendas": -250,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 285000000.0,
-        "credito_no_ano": 1450206078.0,
-        "empenhado": 241669738.09,
-        "liquidado": 124136671.1,
-        "pago": 120693671.91,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 84.8,
-        "pct_pago": 42.3
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3538,37 +2957,25 @@
           "acoes_credito": [
             "211A/6502"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "211A/6502"
+          ],
           "qualificadores": [
             "4-INV · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 4000000.0,
-            "empenhado": 3500000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 4000000.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 4000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "211A",
-                "descricao": "Desenvolvimento e Gestão Ambiental para o Público da Reforma Agrária",
-                "modo": "exata",
-                "subtitulo": "6502",
-                "subtitulo_desc": "No Estado do Paraná (Crédito Extraordinário)",
-                "valor_mp": 4000000.0,
-                "credito_no_ano": 4000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 3500000.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -3579,37 +2986,25 @@
           "acoes_credito": [
             "0427/6501"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "0427/6501"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 16429000.0,
-            "empenhado": 16429000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 16429000.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 16429000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "0427",
-                "descricao": "Concessão de Crédito-Instalação às Famílias Assentadas ( Lei n° 8.629, de 1993)",
-                "modo": "exata",
-                "subtitulo": "6501",
-                "subtitulo_desc": "No Estado do Paraná (Crédito Extraordinário)",
-                "valor_mp": 16429000.0,
-                "credito_no_ano": 16429000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 16429000.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3630,25 +3025,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -200,
-      "dias_para_urgencia": -214,
-      "dias_para_vigencia": -140,
-      "dias_para_emendas": -249,
+      "dias_para_prorrogacao": -201,
+      "dias_para_urgencia": -215,
+      "dias_para_vigencia": -141,
+      "dias_para_emendas": -250,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 20429000.0,
-        "credito_no_ano": 20429000.0,
-        "empenhado": 19929000.0,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
         "liquidado": 0.0,
         "pago": 0.0,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 97.6,
-        "pct_pago": 0.0
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3676,37 +3071,25 @@
           "acoes_credito": [
             "00QU/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00QU/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 10000000000.0,
-            "empenhado": 7000000000.0,
-            "liquidado": 6684872939.0,
-            "pago": 6684872939.0,
-            "credito_no_ano": 7000000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 7000000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00QU",
-                "descricao": "Subvenção Econômica à Comercialização de Óleo Diesel de Uso Rodoviário no Território Nacional (Medida Provisória nº 1.340, de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 10000000000.0,
-                "credito_no_ano": 7000000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 7000000000.0,
-                "pago": 6684872939.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3727,25 +3110,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -208,
-      "dias_para_urgencia": -222,
-      "dias_para_vigencia": -148,
-      "dias_para_emendas": -261,
+      "dias_para_prorrogacao": -209,
+      "dias_para_urgencia": -223,
+      "dias_para_vigencia": -149,
+      "dias_para_emendas": -262,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 10000000000.0,
-        "credito_no_ano": 7000000000.0,
-        "empenhado": 7000000000.0,
-        "liquidado": 6684872939.0,
-        "pago": 6684872939.0,
-        "acoes": 1,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 70.0,
-        "pct_pago": 66.8
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 1,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -3773,37 +3156,25 @@
           "acoes_credito": [
             "21H0/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "21H0/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 3000000.0,
-            "empenhado": 3000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 3000000.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 3000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "21H0",
-                "descricao": "Proteção Socioassistencial em Emergências e Calamidades Públicas",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 3000000.0,
-                "credito_no_ano": 3000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 3000000.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -3814,37 +3185,25 @@
           "acoes_credito": [
             "219G/6503"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "219G/6503"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 2000000.0,
-            "empenhado": 2000000.0,
-            "liquidado": 2000000.0,
-            "pago": 2000000.0,
-            "credito_no_ano": 2000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 2000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "219G",
-                "descricao": "Estruturação da Rede de Serviços e Fortalecimento da Gestão do Sistema Único de Assistência Social (SUAS)",
-                "modo": "exata",
-                "subtitulo": "6503",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 2000000.0,
-                "credito_no_ano": 2000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 2000000.0,
-                "pago": 2000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -3855,37 +3214,25 @@
           "acoes_credito": [
             "00AF/6502"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00AF/6502"
+          ],
           "qualificadores": [
             "5-IFI · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 500000000.0,
-            "empenhado": 500000000.0,
-            "liquidado": 500000000.0,
-            "pago": 500000000.0,
-            "credito_no_ano": 500000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 500000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00AF",
-                "descricao": "Integralização de cotas ao Fundo de Arrendamento Residencial - FAR",
-                "modo": "exata",
-                "subtitulo": "6502",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 500000000.0,
-                "credito_no_ano": 500000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 500000000.0,
-                "pago": 500000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -3896,37 +3243,25 @@
           "acoes_credito": [
             "00Y0/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00Y0/6500"
+          ],
           "qualificadores": [
             "5-IFI · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 300000000.0,
-            "empenhado": 300000000.0,
-            "liquidado": 300000000.0,
-            "pago": 300000000.0,
-            "credito_no_ano": 300000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 300000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00Y0",
-                "descricao": "Integralização de Cotas do Fundo Garantidor de Operações (FGO) destinada a garantir financiamento para pessoas físicas ou jurídicas afetadas pelos eventos climáticos ocorridos em fevereiro e março de 2026",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 300000000.0,
-                "credito_no_ano": 300000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 300000000.0,
-                "pago": 300000000.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -3937,37 +3272,25 @@
           "acoes_credito": [
             "00WH/6502"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "00WH/6502"
+          ],
           "qualificadores": [
             "5-IFI · RP 0 · fonte 3042"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 500000000.0,
-            "empenhado": 214728019.0,
-            "liquidado": 214728019.0,
-            "pago": 214728019.0,
-            "credito_no_ano": 214728019.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 214728019.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "00WH",
-                "descricao": "Financiamentos de Operações para Apoiar Ações de Mitigação e Adaptação às Mudanças Climáticas e de Enfrentamento de Consequências Sociais e Econômicas de Calamidades Públicas",
-                "modo": "exata",
-                "subtitulo": "6502",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 500000000.0,
-                "credito_no_ano": 214728019.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 214728019.0,
-                "pago": 214728019.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -3988,25 +3311,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -209,
-      "dias_para_urgencia": -223,
-      "dias_para_vigencia": -149,
-      "dias_para_emendas": -262,
+      "dias_para_prorrogacao": -210,
+      "dias_para_urgencia": -224,
+      "dias_para_vigencia": -150,
+      "dias_para_emendas": -263,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
         "rateado": false,
-        "base": 1305000000.0,
-        "credito_no_ano": 1019728019.0,
-        "empenhado": 1019728019.0,
-        "liquidado": 1016728019.0,
-        "pago": 1016728019.0,
-        "acoes": 5,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 78.1,
-        "pct_pago": 77.9
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 5,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -4035,50 +3358,26 @@
             "00XZ/6500",
             "22BO/6507"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "22BO/6507",
+            "00XZ/6500"
+          ],
           "qualificadores": [
             "3-ODC · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 266512000.0,
-            "empenhado": 231715249.69,
-            "liquidado": 117181296.66,
-            "pago": 116143529.66,
-            "credito_no_ano": 341856207.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 341856207.0,
-            "acoes": 2,
-            "detalhe_acoes": [
-              {
-                "acao": "22BO",
-                "descricao": "Ações de Proteção e Defesa Civil",
-                "modo": "exata",
-                "subtitulo": "6507",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 230000000.0,
-                "credito_no_ano": 230000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 195203251.0,
-                "pago": 80393618.0
-              },
-              {
-                "acao": "00XZ",
-                "descricao": "Apoio Financeiro às Famílias Residentes nos Municípios da Zona da Mata (MG) em Decorrência de Eventos Climáticos (MP nº 1.338, de 6 de março de 2026)",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 36512000.0,
-                "credito_no_ano": 111856207.0,
-                "fator": 0.3264,
-                "dotacao_inicial": 0.0,
-                "empenhado": 36511998.69,
-                "pago": 35749911.66
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -4099,25 +3398,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": false,
-      "dias_para_prorrogacao": -218,
-      "dias_para_urgencia": -232,
-      "dias_para_vigencia": -158,
-      "dias_para_emendas": -270,
+      "dias_para_prorrogacao": -219,
+      "dias_para_urgencia": -233,
+      "dias_para_vigencia": -159,
+      "dias_para_emendas": -271,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 266512000.0,
-        "credito_no_ano": 341856207.0,
-        "empenhado": 231715249.69,
-        "liquidado": 117181296.66,
-        "pago": 116143529.66,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 86.9,
-        "pct_pago": 43.6
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     },
     {
@@ -4145,37 +3444,25 @@
           "acoes_credito": [
             "22BO/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "22BO/6500"
+          ],
           "qualificadores": [
             "4-INV · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
-            "rateado": true,
+            "modo": "direta",
+            "rateado": false,
             "contaminadas": 0,
-            "base": 220000000.0,
-            "empenhado": 186552078.52,
-            "liquidado": 95824798.74,
-            "pago": 93167044.98,
-            "credito_no_ano": 1450206078.0,
+            "base": 0.0,
+            "empenhado": 0.0,
+            "liquidado": 0.0,
+            "pago": 0.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 1450206078.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "22BO",
-                "descricao": "Ações de Proteção e Defesa Civil",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "Nacional (Crédito Extraordinário)",
-                "valor_mp": 220000000.0,
-                "credito_no_ano": 1450206078.0,
-                "fator": 0.1517,
-                "dotacao_inicial": 0.0,
-                "empenhado": 186552078.52,
-                "pago": 93167044.98
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         },
         {
@@ -4186,37 +3473,25 @@
           "acoes_credito": [
             "14VI/6500"
           ],
-          "acoes_ausentes": [],
+          "acoes_ausentes": [
+            "14VI/6500"
+          ],
           "qualificadores": [
             "4-INV · RP 2 · fonte 3000"
           ],
           "execucao": {
-            "modo": "exata",
+            "modo": "direta",
             "rateado": false,
             "contaminadas": 0,
-            "base": 30000000.0,
-            "empenhado": 30000000.0,
+            "base": 0.0,
+            "empenhado": 0.0,
             "liquidado": 0.0,
             "pago": 0.0,
-            "credito_no_ano": 30000000.0,
+            "credito_no_ano": 0.0,
             "dotacao_inicial": 0.0,
-            "dotacao_atual": 30000000.0,
-            "acoes": 1,
-            "detalhe_acoes": [
-              {
-                "acao": "14VI",
-                "descricao": "Implantação de Infraestruturas para Segurança Hídrica",
-                "modo": "exata",
-                "subtitulo": "6500",
-                "subtitulo_desc": "No Estado de Minas Gerais (Crédito Extraordinário)",
-                "valor_mp": 30000000.0,
-                "credito_no_ano": 30000000.0,
-                "fator": 1.0,
-                "dotacao_inicial": 0.0,
-                "empenhado": 30000000.0,
-                "pago": 0.0
-              }
-            ]
+            "dotacao_atual": 0.0,
+            "acoes": 0,
+            "detalhe_acoes": []
           }
         }
       ],
@@ -4237,25 +3512,25 @@
       "vigente": false,
       "encerrada": true,
       "sem_relator": true,
-      "dias_para_prorrogacao": -253,
-      "dias_para_urgencia": -267,
-      "dias_para_vigencia": -193,
-      "dias_para_emendas": -305,
+      "dias_para_prorrogacao": -254,
+      "dias_para_urgencia": -268,
+      "dias_para_vigencia": -194,
+      "dias_para_emendas": -306,
       "emendas_abertas": false,
       "execucao": {
         "origem": "anexo",
-        "modo": "exata",
+        "modo": "direta",
         "contaminadas": 0,
-        "rateado": true,
-        "base": 250000000.0,
-        "credito_no_ano": 1480206078.0,
-        "empenhado": 216552078.52,
-        "liquidado": 95824798.74,
-        "pago": 93167044.98,
-        "acoes": 2,
-        "acoes_ausentes": 0,
-        "pct_empenhado": 86.6,
-        "pct_pago": 37.3
+        "rateado": false,
+        "base": 0.0,
+        "credito_no_ano": 0.0,
+        "empenhado": 0.0,
+        "liquidado": 0.0,
+        "pago": 0.0,
+        "acoes": 0,
+        "acoes_ausentes": 2,
+        "pct_empenhado": null,
+        "pct_pago": null
       }
     }
   ]
