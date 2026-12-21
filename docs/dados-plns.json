@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T00:08:18+00:00",
+  "atualizado_em": "2026-12-21T18:37:31+00:00",
   "anos": [
     2026
   ],
@@ -984,10 +984,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 1065720991305.0,
-              "dotacao_atual": 1058954308439.0,
+              "dotacao_atual": 1058354308439.0,
               "aumento_pct": 14.2,
-              "empenhado": 1051531002631.0,
-              "pago": 976508394176.0,
+              "empenhado": 1051530883651.0,
+              "pago": 976532709855.0,
               "descricao_siop": "Benefícios Previdenciários",
               "subtitulo_desc": "Nacional"
             }
@@ -1007,7 +1007,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 158632791717.0,
-              "dotacao_atual": 160856385200.0,
+              "dotacao_atual": 160764251482.0,
               "aumento_pct": 16.4,
               "empenhado": 160764244531.0,
               "pago": 160764244531.0,
@@ -1030,10 +1030,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 54992331122.0,
-              "dotacao_atual": 54699755367.0,
+              "dotacao_atual": 54830611608.0,
               "aumento_pct": 13.1,
               "empenhado": 54683912702.0,
-              "pago": 50093559939.0,
+              "pago": 50094755155.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa Idosa e da Renda Mensal Vitalícia (RMV) por Idade",
               "subtitulo_desc": "Nacional"
             },
@@ -1045,10 +1045,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 68247715106.0,
-              "dotacao_atual": 79964161036.0,
+              "dotacao_atual": 78989780449.0,
               "aumento_pct": 2.0,
-              "empenhado": 72892973798.0,
-              "pago": 72187776893.0,
+              "empenhado": 78985755543.0,
+              "pago": 72190979715.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa com Deficiência e da Renda Mensal Vitalícia (RMV) por Invalidez",
               "subtitulo_desc": "Nacional"
             }
@@ -1912,7 +1912,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 926000.0,
-              "dotacao_atual": 2381000.0,
+              "dotacao_atual": 2363596.0,
               "aumento_pct": 157.1,
               "empenhado": 2363595.0,
               "pago": 1109979.0,
@@ -1935,7 +1935,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 183598965.0,
-              "dotacao_atual": 327559502.0,
+              "dotacao_atual": 325145471.0,
               "aumento_pct": 3.3,
               "empenhado": 306308883.0,
               "pago": 239428943.0,
@@ -1980,7 +1980,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 500000.0,
-              "dotacao_atual": 650000.0,
+              "dotacao_atual": 499504.0,
               "aumento_pct": 30.0,
               "empenhado": 650000.0,
               "pago": 499503.0,
@@ -2005,7 +2005,7 @@
               "dotacao_inicial": 1133932378.0,
               "dotacao_atual": 1950736762.0,
               "aumento_pct": 9.6,
-              "empenhado": 836163488.0,
+              "empenhado": 882646940.0,
               "pago": 824499569.0,
               "descricao_siop": "Financiamento de Projetos do Setor Produtivo no âmbito do Fundo de Desenvolvimento do Nordeste - FDNE (Lei Complementar nº 125, de 3 de janeiro de 2007)",
               "subtitulo_desc": "Nacional"
@@ -2049,7 +2049,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 1575455.0,
-              "dotacao_atual": 2124424.0,
+              "dotacao_atual": 2093863.0,
               "aumento_pct": 1.9,
               "empenhado": 2093863.0,
               "pago": 1756702.0,
@@ -3148,7 +3148,7 @@
               "dotacao_atual": 2700968.0,
               "aumento_pct": 10.6,
               "empenhado": 2648316.0,
-              "pago": 2406408.0,
+              "pago": 2406457.0,
               "descricao_siop": "Publicidade Institucional e de Utilidade Pública",
               "subtitulo_desc": "Na 1ª Região da Justiça Federal - AC, AM, AP, BA, DF, GO, MA, MT, PA, PI, RO, RR, TO"
             }
@@ -3193,8 +3193,8 @@
               "dotacao_inicial": 89868054.0,
               "dotacao_atual": 110760528.0,
               "aumento_pct": 8.9,
-              "empenhado": 83152668.0,
-              "pago": 63309891.0,
+              "empenhado": 85699210.0,
+              "pago": 63450809.0,
               "descricao_siop": "Julgamento de Causas na Justiça Federal",
               "subtitulo_desc": "Na 6ª Região da Justiça Federal - MG"
             }
@@ -3871,10 +3871,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 104580102.0,
-              "dotacao_atual": 139231968.0,
+              "dotacao_atual": 139223737.0,
               "aumento_pct": 9.4,
               "empenhado": 111999273.0,
-              "pago": 71623096.0,
+              "pago": 72302516.0,
               "descricao_siop": "Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade",
               "subtitulo_desc": "Nacional"
             }
@@ -3894,10 +3894,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 380258708.0,
-              "dotacao_atual": 607595637.0,
+              "dotacao_atual": 607386807.0,
               "aumento_pct": 27.1,
-              "empenhado": 525447714.0,
-              "pago": 371013365.0,
+              "empenhado": 525043879.0,
+              "pago": 372667762.0,
               "descricao_siop": "Prevenção e Repressão ao Tráfico Ilícito de Drogas e a Crimes Praticados contra Bens, Serviços e Interesses da União",
               "subtitulo_desc": "Nacional"
             },
@@ -3912,7 +3912,7 @@
               "dotacao_atual": 431695157.0,
               "aumento_pct": 2.0,
               "empenhado": 431694935.0,
-              "pago": 327022434.0,
+              "pago": 382304151.0,
               "descricao_siop": "Manutenção do Sistema de Emissão de Passaporte, Controle do Tráfego Internacional e de Registros de Estrangeiros",
               "subtitulo_desc": "Nacional"
             }
@@ -3932,10 +3932,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 120001000.0,
-              "dotacao_atual": 175023668.0,
+              "dotacao_atual": 175023667.0,
               "aumento_pct": 4.1,
               "empenhado": 173143682.0,
-              "pago": 48841498.0,
+              "pago": 48944636.0,
               "descricao_siop": "Apoio e Fomento a Projetos de Defesa de Direitos Difusos",
               "subtitulo_desc": "Nacional"
             }
@@ -3957,8 +3957,8 @@
               "dotacao_inicial": 14146660.0,
               "dotacao_atual": 19683325.0,
               "aumento_pct": 14.1,
-              "empenhado": 19683325.0,
-              "pago": 13734227.0,
+              "empenhado": 19676666.0,
+              "pago": 13992190.0,
               "descricao_siop": "Administração da Unidade",
               "subtitulo_desc": "Nacional"
             },
@@ -3970,10 +3970,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 11544660.0,
-              "dotacao_atual": 14936347.0,
+              "dotacao_atual": 15712645.0,
               "aumento_pct": 4.4,
-              "empenhado": 14051341.0,
-              "pago": 11940569.0,
+              "empenhado": 14051346.0,
+              "pago": 11954200.0,
               "descricao_siop": "Suporte à Fiscalização em Instalações sob Controle Regulatório, nas Áreas de Proteção Radiológica Ambiental, Ocupacional e do Paciente",
               "subtitulo_desc": "Nacional"
             }
@@ -3995,7 +3995,7 @@
               "dotacao_inicial": 1133932378.0,
               "dotacao_atual": 1950736762.0,
               "aumento_pct": 36.7,
-              "empenhado": 836163488.0,
+              "empenhado": 882646940.0,
               "pago": 824499569.0,
               "descricao_siop": "Financiamento de Projetos do Setor Produtivo no âmbito do Fundo de Desenvolvimento do Nordeste - FDNE (Lei Complementar nº 125, de 3 de janeiro de 2007)",
               "subtitulo_desc": "Nacional"
@@ -4245,10 +4245,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 411043307.0,
-              "dotacao_atual": 388982538.0,
+              "dotacao_atual": 388874315.0,
               "aumento_pct": 58.4,
-              "empenhado": 262448372.0,
-              "pago": 10938663.0,
+              "empenhado": 285929487.0,
+              "pago": 14184179.0,
               "descricao_siop": "Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária",
               "subtitulo_desc": "Nacional"
             }
@@ -4326,10 +4326,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 15255476.0,
-              "dotacao_atual": 32293396.0,
+              "dotacao_atual": 32292537.0,
               "aumento_pct": 86.4,
               "empenhado": 25327558.0,
-              "pago": 6875751.0,
+              "pago": 6875829.0,
               "descricao_siop": "Fomento à Pesquisa e ao Desenvolvimento Científico e Tecnológico",
               "subtitulo_desc": "Nacional"
             }
