@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T01:09:54+00:00",
+  "atualizado_em": "2026-12-24T16:09:06+00:00",
   "anos": [
     2026
   ],
@@ -986,8 +986,8 @@
               "dotacao_inicial": 1065720991305.0,
               "dotacao_atual": 1058354308439.0,
               "aumento_pct": 14.2,
-              "empenhado": 1010990783651.0,
-              "pago": 983523742681.0,
+              "empenhado": 1010990983651.0,
+              "pago": 987760197877.0,
               "descricao_siop": "Benefícios Previdenciários",
               "subtitulo_desc": "Nacional"
             }
@@ -1033,7 +1033,7 @@
               "dotacao_atual": 54830611608.0,
               "aumento_pct": 13.1,
               "empenhado": 54683912702.0,
-              "pago": 50915960693.0,
+              "pago": 51378168195.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa Idosa e da Renda Mensal Vitalícia (RMV) por Idade",
               "subtitulo_desc": "Nacional"
             },
@@ -1048,7 +1048,7 @@
               "dotacao_atual": 78989506251.0,
               "aumento_pct": 2.0,
               "empenhado": 78985755543.0,
-              "pago": 73352290125.0,
+              "pago": 74042916118.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa com Deficiência e da Renda Mensal Vitalícia (RMV) por Invalidez",
               "subtitulo_desc": "Nacional"
             }
@@ -1208,13 +1208,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1229,13 +1231,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1250,13 +1254,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1271,13 +1277,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1292,13 +1300,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1313,13 +1323,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1334,13 +1346,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1355,13 +1369,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1376,13 +1392,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1388.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1388.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1397,13 +1415,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1418,13 +1438,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1439,13 +1461,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1460,13 +1484,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1481,13 +1507,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1502,13 +1530,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1523,13 +1553,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1630.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1630.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1544,13 +1576,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1565,13 +1599,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1586,13 +1622,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 22504.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 22504.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1607,13 +1645,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1628,13 +1668,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1649,13 +1691,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1670,13 +1714,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 10497.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 10497.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1691,13 +1737,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1712,13 +1760,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1733,13 +1783,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1754,13 +1806,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1775,13 +1829,15 @@
               "subtitulo": "0001",
               "descricao": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados -",
               "valor": 1000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 1000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Compensação Financeira entre o RPPSU e os demais RPPS dos entes federados",
+              "subtitulo_desc": "Nacional"
             }
           ]
         },
@@ -1796,13 +1852,15 @@
               "subtitulo": "5664",
               "descricao": "Demais Aposentadorias e Complementações - Em Brasília - DF",
               "valor": 2224926.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 2224926.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Demais Aposentadorias e Complementações",
+              "subtitulo_desc": "Em Brasília - DF"
             }
           ]
         }
@@ -2006,7 +2064,7 @@
               "dotacao_atual": 1950736762.0,
               "aumento_pct": 9.6,
               "empenhado": 1317511373.0,
-              "pago": 836163488.0,
+              "pago": 1271027921.0,
               "descricao_siop": "Financiamento de Projetos do Setor Produtivo no âmbito do Fundo de Desenvolvimento do Nordeste - FDNE (Lei Complementar nº 125, de 3 de janeiro de 2007)",
               "subtitulo_desc": "Nacional"
             }
@@ -2028,7 +2086,7 @@
               "dotacao_inicial": 590681871.0,
               "dotacao_atual": 988596491.0,
               "aumento_pct": 67.4,
-              "empenhado": 98063848.0,
+              "empenhado": 149063848.0,
               "pago": 0.0,
               "descricao_siop": "Financiamento de Projetos do Setor Produtivo no âmbito do Fundo de Desenvolvimento do Centro-Oeste - FDCO (Lei Complementar nº 129, de 8 de janeiro de 2009)",
               "subtitulo_desc": "Na Região Centro-Oeste"
@@ -2051,7 +2109,7 @@
               "dotacao_inicial": 1575455.0,
               "dotacao_atual": 2093863.0,
               "aumento_pct": 1.9,
-              "empenhado": 2093863.0,
+              "empenhado": 1904164.0,
               "pago": 1756702.0,
               "descricao_siop": "Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos",
               "subtitulo_desc": "Nacional"
@@ -2209,7 +2267,7 @@
               "dotacao_atual": 15656746.0,
               "aumento_pct": null,
               "empenhado": 619993.0,
-              "pago": 0.0,
+              "pago": 50836.0,
               "descricao_siop": "Construção e Ampliação nos Estabelecimentos Penais Federais",
               "subtitulo_desc": "No Município de Campo Grande - MS"
             },
@@ -3193,8 +3251,8 @@
               "dotacao_inicial": 89868054.0,
               "dotacao_atual": 110760528.0,
               "aumento_pct": 8.9,
-              "empenhado": 85632534.0,
-              "pago": 65442268.0,
+              "empenhado": 85630428.0,
+              "pago": 65566857.0,
               "descricao_siop": "Julgamento de Causas na Justiça Federal",
               "subtitulo_desc": "Na 6ª Região da Justiça Federal - MG"
             }
@@ -3260,10 +3318,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 12000000.0,
-              "dotacao_atual": 23855701.0,
+              "dotacao_atual": 22855701.0,
               "aumento_pct": 118.8,
-              "empenhado": 20227608.0,
-              "pago": 20227608.0,
+              "empenhado": 22855701.0,
+              "pago": 21634485.0,
               "descricao_siop": "Construção do Edifício-Sede da Procuradoria da República de Natal - RN",
               "subtitulo_desc": "No Município de Natal - RN"
             }
@@ -3575,13 +3633,15 @@
               "subtitulo": "1795",
               "descricao": "Aquisição de Imóvel para Anexo do Edifício-Sede do TRE-AL - No Município",
               "valor": 283728.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 283728.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Aquisição de Imóvel para Anexo do Edifício-Sede do TRE-AL",
+              "subtitulo_desc": "No Município de Maceió - AL"
             }
           ]
         },
@@ -3596,13 +3656,15 @@
               "subtitulo": "4104",
               "descricao": "Ampliação do Edifício-Sede do Tribunal Regional do Trabalho da 9ª Região -",
               "valor": 3925000.0,
-              "encontrada": false,
-              "dotacao_inicial": null,
-              "dotacao_atual": null,
+              "encontrada": true,
+              "nova": true,
+              "dotacao_inicial": 0.0,
+              "dotacao_atual": 3925000.0,
               "aumento_pct": null,
-              "empenhado": null,
-              "pago": null,
-              "nova": true
+              "empenhado": 0.0,
+              "pago": 0.0,
+              "descricao_siop": "Ampliação do Edifício-Sede do Tribunal Regional do Trabalho da 9ª Região - PR",
+              "subtitulo_desc": "No Município de Curitiba - PR"
             }
           ]
         }
@@ -3874,7 +3936,7 @@
               "dotacao_atual": 139223737.0,
               "aumento_pct": 9.4,
               "empenhado": 112799273.0,
-              "pago": 75152582.0,
+              "pago": 77489832.0,
               "descricao_siop": "Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade",
               "subtitulo_desc": "Nacional"
             }
@@ -3896,8 +3958,8 @@
               "dotacao_inicial": 380258708.0,
               "dotacao_atual": 607386807.0,
               "aumento_pct": 27.1,
-              "empenhado": 522463117.0,
-              "pago": 374614756.0,
+              "empenhado": 522037241.0,
+              "pago": 376114477.0,
               "descricao_siop": "Prevenção e Repressão ao Tráfico Ilícito de Drogas e a Crimes Praticados contra Bens, Serviços e Interesses da União",
               "subtitulo_desc": "Nacional"
             },
@@ -3912,7 +3974,7 @@
               "dotacao_atual": 431695157.0,
               "aumento_pct": 2.0,
               "empenhado": 431694935.0,
-              "pago": 382623760.0,
+              "pago": 382763783.0,
               "descricao_siop": "Manutenção do Sistema de Emissão de Passaporte, Controle do Tráfego Internacional e de Registros de Estrangeiros",
               "subtitulo_desc": "Nacional"
             }
@@ -3934,8 +3996,8 @@
               "dotacao_inicial": 120001000.0,
               "dotacao_atual": 175023667.0,
               "aumento_pct": 4.1,
-              "empenhado": 173487368.0,
-              "pago": 53045656.0,
+              "empenhado": 173477912.0,
+              "pago": 66535570.0,
               "descricao_siop": "Apoio e Fomento a Projetos de Defesa de Direitos Difusos",
               "subtitulo_desc": "Nacional"
             }
@@ -3957,8 +4019,8 @@
               "dotacao_inicial": 14146660.0,
               "dotacao_atual": 19683325.0,
               "aumento_pct": 14.1,
-              "empenhado": 19433582.0,
-              "pago": 14485401.0,
+              "empenhado": 19032419.0,
+              "pago": 15402683.0,
               "descricao_siop": "Administração da Unidade",
               "subtitulo_desc": "Nacional"
             },
@@ -3973,7 +4035,7 @@
               "dotacao_atual": 15712645.0,
               "aumento_pct": 4.4,
               "empenhado": 14195347.0,
-              "pago": 11971318.0,
+              "pago": 12230730.0,
               "descricao_siop": "Suporte à Fiscalização em Instalações sob Controle Regulatório, nas Áreas de Proteção Radiológica Ambiental, Ocupacional e do Paciente",
               "subtitulo_desc": "Nacional"
             }
@@ -3996,7 +4058,7 @@
               "dotacao_atual": 1950736762.0,
               "aumento_pct": 36.7,
               "empenhado": 1317511373.0,
-              "pago": 836163488.0,
+              "pago": 1271027921.0,
               "descricao_siop": "Financiamento de Projetos do Setor Produtivo no âmbito do Fundo de Desenvolvimento do Nordeste - FDNE (Lei Complementar nº 125, de 3 de janeiro de 2007)",
               "subtitulo_desc": "Nacional"
             }
@@ -4247,7 +4309,7 @@
               "dotacao_inicial": 411043307.0,
               "dotacao_atual": 388874315.0,
               "aumento_pct": 58.4,
-              "empenhado": 285779489.0,
+              "empenhado": 285899508.0,
               "pago": 18854166.0,
               "descricao_siop": "Implantação das Soluções Tecnológicas Decorrentes da Reforma Tributária",
               "subtitulo_desc": "Nacional"
