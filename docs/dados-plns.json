@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T01:04:37+00:00",
+  "atualizado_em": "2026-12-25T16:15:24+00:00",
   "anos": [
     2026
   ],
@@ -986,8 +986,8 @@
               "dotacao_inicial": 1065720991305.0,
               "dotacao_atual": 1058354308439.0,
               "aumento_pct": 14.2,
-              "empenhado": 1010990983651.0,
-              "pago": 987760197877.0,
+              "empenhado": 1050990114289.0,
+              "pago": 987808165607.0,
               "descricao_siop": "Benefícios Previdenciários",
               "subtitulo_desc": "Nacional"
             }
@@ -1032,8 +1032,8 @@
               "dotacao_inicial": 54992331122.0,
               "dotacao_atual": 54830611608.0,
               "aumento_pct": 13.1,
-              "empenhado": 54683912702.0,
-              "pago": 51378168195.0,
+              "empenhado": 54684137880.0,
+              "pago": 51379611669.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa Idosa e da Renda Mensal Vitalícia (RMV) por Idade",
               "subtitulo_desc": "Nacional"
             },
@@ -1047,8 +1047,8 @@
               "dotacao_inicial": 68247715106.0,
               "dotacao_atual": 78989506251.0,
               "aumento_pct": 2.0,
-              "empenhado": 78985755543.0,
-              "pago": 74042916118.0,
+              "empenhado": 78985887632.0,
+              "pago": 74048553611.0,
               "descricao_siop": "Benefícios de Prestação Continuada (BPC) à Pessoa com Deficiência e da Renda Mensal Vitalícia (RMV) por Invalidez",
               "subtitulo_desc": "Nacional"
             }
@@ -2040,7 +2040,7 @@
               "dotacao_inicial": 500000.0,
               "dotacao_atual": 499504.0,
               "aumento_pct": 30.0,
-              "empenhado": 650000.0,
+              "empenhado": 499503.0,
               "pago": 499503.0,
               "descricao_siop": "Fomento aos objetivos e instrumentos da Política Nacional de Irrigação",
               "subtitulo_desc": "Nacional"
@@ -3251,8 +3251,8 @@
               "dotacao_inicial": 89868054.0,
               "dotacao_atual": 110760528.0,
               "aumento_pct": 8.9,
-              "empenhado": 85630428.0,
-              "pago": 65566857.0,
+              "empenhado": 85245399.0,
+              "pago": 66349924.0,
               "descricao_siop": "Julgamento de Causas na Justiça Federal",
               "subtitulo_desc": "Na 6ª Região da Justiça Federal - MG"
             }
@@ -3661,7 +3661,7 @@
               "dotacao_inicial": 0.0,
               "dotacao_atual": 3925000.0,
               "aumento_pct": null,
-              "empenhado": 0.0,
+              "empenhado": 3925000.0,
               "pago": 0.0,
               "descricao_siop": "Ampliação do Edifício-Sede do Tribunal Regional do Trabalho da 9ª Região - PR",
               "subtitulo_desc": "No Município de Curitiba - PR"
@@ -3935,8 +3935,8 @@
               "dotacao_inicial": 104580102.0,
               "dotacao_atual": 139223737.0,
               "aumento_pct": 9.4,
-              "empenhado": 112799273.0,
-              "pago": 77489832.0,
+              "empenhado": 113086081.0,
+              "pago": 78848815.0,
               "descricao_siop": "Desenvolvimento de Políticas de Segurança Pública, Prevenção e Enfrentamento à Criminalidade",
               "subtitulo_desc": "Nacional"
             }
@@ -3958,8 +3958,8 @@
               "dotacao_inicial": 380258708.0,
               "dotacao_atual": 607386807.0,
               "aumento_pct": 27.1,
-              "empenhado": 522037241.0,
-              "pago": 376114477.0,
+              "empenhado": 525097871.0,
+              "pago": 381381834.0,
               "descricao_siop": "Prevenção e Repressão ao Tráfico Ilícito de Drogas e a Crimes Praticados contra Bens, Serviços e Interesses da União",
               "subtitulo_desc": "Nacional"
             },
@@ -3974,7 +3974,7 @@
               "dotacao_atual": 431695157.0,
               "aumento_pct": 2.0,
               "empenhado": 431694935.0,
-              "pago": 382763783.0,
+              "pago": 383022141.0,
               "descricao_siop": "Manutenção do Sistema de Emissão de Passaporte, Controle do Tráfego Internacional e de Registros de Estrangeiros",
               "subtitulo_desc": "Nacional"
             }
@@ -3996,8 +3996,8 @@
               "dotacao_inicial": 120001000.0,
               "dotacao_atual": 175023667.0,
               "aumento_pct": 4.1,
-              "empenhado": 173477912.0,
-              "pago": 66535570.0,
+              "empenhado": 173472256.0,
+              "pago": 66439201.0,
               "descricao_siop": "Apoio e Fomento a Projetos de Defesa de Direitos Difusos",
               "subtitulo_desc": "Nacional"
             }
@@ -4136,10 +4136,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 36504001.0,
-              "dotacao_atual": 53294331.0,
+              "dotacao_atual": 54562897.0,
               "aumento_pct": 3.5,
               "empenhado": 53294331.0,
-              "pago": 49997305.0,
+              "pago": 53294331.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio São Francisco"
             },
@@ -4151,10 +4151,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 20560171.0,
-              "dotacao_atual": 26421066.0,
+              "dotacao_atual": 27130020.0,
               "aumento_pct": 3.4,
               "empenhado": 26421066.0,
-              "pago": 25414448.0,
+              "pago": 26421066.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia dos Rios Piracicaba, Capivari e Jundiaí"
             },
@@ -4166,10 +4166,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 18592964.0,
-              "dotacao_atual": 21870902.0,
+              "dotacao_atual": 22391982.0,
               "aumento_pct": 2.8,
               "empenhado": 21870902.0,
-              "pago": 20093896.0,
+              "pago": 21460597.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio Grande"
             },
@@ -4181,7 +4181,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 15623235.0,
-              "dotacao_atual": 20970505.0,
+              "dotacao_atual": 21455422.0,
               "aumento_pct": 3.1,
               "empenhado": 20970505.0,
               "pago": 14371421.0,
@@ -4196,10 +4196,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 18969129.0,
-              "dotacao_atual": 21877131.0,
+              "dotacao_atual": 22005061.0,
               "aumento_pct": 0.7,
               "empenhado": 21877131.0,
-              "pago": 17280804.0,
+              "pago": 19401743.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio Doce"
             },
@@ -4211,10 +4211,10 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 22552740.0,
-              "dotacao_atual": 22289560.0,
+              "dotacao_atual": 22318474.0,
               "aumento_pct": 0.1,
               "empenhado": 22289560.0,
-              "pago": 19383065.0,
+              "pago": 20956372.0,
               "descricao_siop": "Transferência dos Recursos da Cobrança às Agências de Águas (Leis nº 9.433/1997 e nº 10.881/2004)",
               "subtitulo_desc": "Na Bacia do Rio Paraíba do Sul"
             },
@@ -4226,7 +4226,7 @@
               "encontrada": true,
               "nova": false,
               "dotacao_inicial": 465872.0,
-              "dotacao_atual": 65000.0,
+              "dotacao_atual": 79567.0,
               "aumento_pct": 3.1,
               "empenhado": 65000.0,
               "pago": 22737.0,
