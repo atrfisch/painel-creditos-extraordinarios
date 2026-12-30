@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T01:48:37+00:00",
+  "atualizado_em": "2026-12-30T16:49:59+00:00",
   "anos": [
     2026
   ],
@@ -46,9 +46,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 11012000000.0,
-            "empenhado": 9077747826.98,
-            "liquidado": 9077747826.98,
-            "pago": 9077747826.98,
+            "empenhado": 9194056964.99,
+            "liquidado": 9101372546.38,
+            "pago": 9101372546.38,
             "credito_no_ano": 45071000000.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 45071000000.0,
@@ -64,8 +64,8 @@
                 "credito_no_ano": 22795000000.0,
                 "fator": 0.3244,
                 "dotacao_inicial": 0.0,
-                "empenhado": 6781173106.9,
-                "pago": 6781173106.9
+                "empenhado": 6804797826.29,
+                "pago": 6804797826.29
               },
               {
                 "acao": "00YO",
@@ -77,7 +77,7 @@
                 "credito_no_ano": 21076000000.0,
                 "fator": 0.1147,
                 "dotacao_inicial": 0.0,
-                "empenhado": 2296574720.09,
+                "empenhado": 2389259138.7,
                 "pago": 2296574720.09
               },
               {
@@ -126,13 +126,13 @@
         "rateado": true,
         "base": 11012000000.0,
         "credito_no_ano": 45071000000.0,
-        "empenhado": 9077747826.98,
-        "liquidado": 9077747826.98,
-        "pago": 9077747826.98,
+        "empenhado": 9194056964.99,
+        "liquidado": 9101372546.38,
+        "pago": 9101372546.38,
         "acoes": 3,
         "acoes_ausentes": 0,
-        "pct_empenhado": 82.4,
-        "pct_pago": 82.4
+        "pct_empenhado": 83.5,
+        "pct_pago": 82.6
       }
     },
     {
@@ -169,7 +169,7 @@
             "base": 7750000.0,
             "empenhado": 98131.0,
             "liquidado": 98131.0,
-            "pago": 96958.0,
+            "pago": 98131.0,
             "credito_no_ano": 7750000.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 7750000.0,
@@ -186,7 +186,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 98131.0,
-                "pago": 96958.0
+                "pago": 98131.0
               }
             ]
           }
@@ -246,9 +246,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 10278340.0,
-            "empenhado": 6087308.64,
-            "liquidado": 425200.59,
-            "pago": 346315.36,
+            "empenhado": 6121244.37,
+            "liquidado": 606711.56,
+            "pago": 437542.41,
             "credito_no_ano": 34303340.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 34303340.0,
@@ -264,8 +264,8 @@
                 "credito_no_ano": 30623340.0,
                 "fator": 0.2155,
                 "dotacao_inicial": 0.0,
-                "empenhado": 5121453.64,
-                "pago": 338185.36
+                "empenhado": 5125389.37,
+                "pago": 423653.41
               },
               {
                 "acao": "20UF",
@@ -277,8 +277,8 @@
                 "credito_no_ano": 3680000.0,
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
-                "empenhado": 965855.0,
-                "pago": 8130.0
+                "empenhado": 995855.0,
+                "pago": 13889.0
               }
             ]
           }
@@ -313,13 +313,13 @@
         "rateado": true,
         "base": 24628340.0,
         "credito_no_ano": 48653340.0,
-        "empenhado": 12785293.64,
-        "liquidado": 523331.59,
-        "pago": 443273.36,
+        "empenhado": 12819229.37,
+        "liquidado": 704842.56,
+        "pago": 535673.41,
         "acoes": 4,
         "acoes_ausentes": 0,
-        "pct_empenhado": 51.9,
-        "pct_pago": 1.8
+        "pct_empenhado": 52.1,
+        "pct_pago": 2.2
       }
     },
     {
@@ -354,9 +354,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 300000000.0,
-            "empenhado": 288750908.96,
-            "liquidado": 159909722.02,
-            "pago": 154036814.9,
+            "empenhado": 288386796.91,
+            "liquidado": 164786184.0,
+            "pago": 161756432.94,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -372,8 +372,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.2069,
                 "dotacao_inicial": 0.0,
-                "empenhado": 288750908.96,
-                "pago": 154036814.9
+                "empenhado": 288386796.91,
+                "pago": 161756432.94
               }
             ]
           }
@@ -408,13 +408,13 @@
         "rateado": true,
         "base": 300000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 288750908.96,
-        "liquidado": 159909722.02,
-        "pago": 154036814.9,
+        "empenhado": 288386796.91,
+        "liquidado": 164786184.0,
+        "pago": 161756432.94,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 96.3,
-        "pct_pago": 51.3
+        "pct_empenhado": 96.1,
+        "pct_pago": 53.9
       }
     },
     {
@@ -547,7 +547,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 7520000000.0,
-            "empenhado": 7083235259.45,
+            "empenhado": 7427231609.27,
             "liquidado": 7083235259.45,
             "pago": 7083235259.45,
             "credito_no_ano": 26497000000.0,
@@ -565,7 +565,7 @@
                 "credito_no_ano": 21076000000.0,
                 "fator": 0.2928,
                 "dotacao_inicial": 0.0,
-                "empenhado": 5862584204.78,
+                "empenhado": 6099184479.0,
                 "pago": 5862584204.78
               },
               {
@@ -578,7 +578,7 @@
                 "credito_no_ano": 5421000000.0,
                 "fator": 0.249,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1220651054.68,
+                "empenhado": 1328047130.27,
                 "pago": 1220651054.68
               }
             ]
@@ -614,12 +614,12 @@
         "rateado": true,
         "base": 7520000000.0,
         "credito_no_ano": 26497000000.0,
-        "empenhado": 7083235259.45,
+        "empenhado": 7427231609.27,
         "liquidado": 7083235259.45,
         "pago": 7083235259.45,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 94.2,
+        "pct_empenhado": 98.8,
         "pct_pago": 94.2
       }
     },
@@ -657,7 +657,7 @@
             "base": 40264400.0,
             "empenhado": 40262671.84,
             "liquidado": 1700632.43,
-            "pago": 648246.42,
+            "pago": 1427959.71,
             "credito_no_ano": 53494400.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 53494400.0,
@@ -674,7 +674,7 @@
                 "fator": 0.7527,
                 "dotacao_inicial": 0.0,
                 "empenhado": 40262671.84,
-                "pago": 648246.42
+                "pago": 1427959.71
               }
             ]
           }
@@ -694,9 +694,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 24025000.0,
-            "empenhado": 18647557.36,
-            "liquidado": 1506020.41,
-            "pago": 1231355.64,
+            "empenhado": 18661887.63,
+            "liquidado": 1674452.44,
+            "pago": 1542550.59,
             "credito_no_ano": 30623340.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 30623340.0,
@@ -712,8 +712,8 @@
                 "credito_no_ano": 30623340.0,
                 "fator": 0.7845,
                 "dotacao_inicial": 0.0,
-                "empenhado": 18647557.36,
-                "pago": 1231355.64
+                "empenhado": 18661887.63,
+                "pago": 1542550.59
               }
             ]
           }
@@ -748,13 +748,13 @@
         "rateado": true,
         "base": 64289400.0,
         "credito_no_ano": 84117740.0,
-        "empenhado": 58910229.2,
-        "liquidado": 3206652.84,
-        "pago": 1879602.06,
+        "empenhado": 58924559.47,
+        "liquidado": 3375084.87,
+        "pago": 2970510.3,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 91.6,
-        "pct_pago": 2.9
+        "pct_empenhado": 91.7,
+        "pct_pago": 4.6
       }
     },
     {
@@ -889,7 +889,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 6605000000.0,
-            "empenhado": 6230012867.78,
+            "empenhado": 6524417389.61,
             "liquidado": 6230012867.78,
             "pago": 6230012867.78,
             "credito_no_ano": 26497000000.0,
@@ -907,7 +907,7 @@
                 "credito_no_ano": 21076000000.0,
                 "fator": 0.266,
                 "dotacao_inicial": 0.0,
-                "empenhado": 5327635273.29,
+                "empenhado": 5542646251.83,
                 "pago": 5327635273.29
               },
               {
@@ -920,7 +920,7 @@
                 "credito_no_ano": 5421000000.0,
                 "fator": 0.1841,
                 "dotacao_inicial": 0.0,
-                "empenhado": 902377594.49,
+                "empenhado": 981771137.79,
                 "pago": 902377594.49
               }
             ]
@@ -956,12 +956,12 @@
         "rateado": true,
         "base": 6605000000.0,
         "credito_no_ano": 26497000000.0,
-        "empenhado": 6230012867.78,
+        "empenhado": 6524417389.61,
         "liquidado": 6230012867.78,
         "pago": 6230012867.78,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 94.3,
+        "pct_empenhado": 98.8,
         "pct_pago": 94.3
       }
     },
@@ -1001,7 +1001,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 3152000000.0,
-            "empenhado": 2967360022.42,
+            "empenhado": 3112952859.51,
             "liquidado": 2967360022.42,
             "pago": 2967360022.42,
             "credito_no_ano": 26497000000.0,
@@ -1019,7 +1019,7 @@
                 "credito_no_ano": 21076000000.0,
                 "fator": 0.1211,
                 "dotacao_inicial": 0.0,
-                "empenhado": 2424848442.56,
+                "empenhado": 2522709690.51,
                 "pago": 2424848442.56
               },
               {
@@ -1032,7 +1032,7 @@
                 "credito_no_ano": 5421000000.0,
                 "fator": 0.1107,
                 "dotacao_inicial": 0.0,
-                "empenhado": 542511579.86,
+                "empenhado": 590243169.01,
                 "pago": 542511579.86
               }
             ]
@@ -1068,12 +1068,12 @@
         "rateado": true,
         "base": 3152000000.0,
         "credito_no_ano": 26497000000.0,
-        "empenhado": 2967360022.42,
+        "empenhado": 3112952859.51,
         "liquidado": 2967360022.42,
         "pago": 2967360022.42,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 94.1,
+        "pct_empenhado": 98.8,
         "pct_pago": 94.1
       }
     },
@@ -1360,9 +1360,9 @@
             "rateado": false,
             "contaminadas": 0,
             "base": 849786560.0,
-            "empenhado": 329256891.0,
-            "liquidado": 185221322.0,
-            "pago": 182887506.0,
+            "empenhado": 341065274.0,
+            "liquidado": 185336161.0,
+            "pago": 182932322.0,
             "credito_no_ano": 849786560.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 849786560.0,
@@ -1378,8 +1378,8 @@
                 "credito_no_ano": 849786560.0,
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
-                "empenhado": 329256891.0,
-                "pago": 182887506.0
+                "empenhado": 341065274.0,
+                "pago": 182932322.0
               }
             ]
           }
@@ -1402,9 +1402,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 75199400.0,
-            "empenhado": 74461933.16,
-            "liquidado": 30852936.57,
-            "pago": 26847195.58,
+            "empenhado": 74469685.16,
+            "liquidado": 31846400.57,
+            "pago": 27118452.29,
             "credito_no_ano": 115463800.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 115463800.0,
@@ -1420,8 +1420,8 @@
                 "credito_no_ano": 61969400.0,
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
-                "empenhado": 61232501.0,
-                "pago": 26634196.0
+                "empenhado": 61240253.0,
+                "pago": 26649256.0
               },
               {
                 "acao": "2798",
@@ -1434,7 +1434,7 @@
                 "fator": 0.2473,
                 "dotacao_inicial": 0.0,
                 "empenhado": 13229432.16,
-                "pago": 212999.58
+                "pago": 469196.29
               }
             ]
           }
@@ -1469,12 +1469,12 @@
         "rateado": true,
         "base": 924985960.0,
         "credito_no_ano": 965250360.0,
-        "empenhado": 403718824.16,
-        "liquidado": 216074258.57,
-        "pago": 209734701.58,
+        "empenhado": 415534959.16,
+        "liquidado": 217182561.57,
+        "pago": 210050774.29,
         "acoes": 3,
         "acoes_ausentes": 0,
-        "pct_empenhado": 43.6,
+        "pct_empenhado": 44.9,
         "pct_pago": 22.7
       }
     },
@@ -1512,9 +1512,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 360000000.0,
-            "empenhado": 346501090.75,
-            "liquidado": 191891666.42,
-            "pago": 184844177.88,
+            "empenhado": 346064156.3,
+            "liquidado": 197743420.79,
+            "pago": 194107719.52,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -1530,8 +1530,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.2482,
                 "dotacao_inicial": 0.0,
-                "empenhado": 346501090.75,
-                "pago": 184844177.88
+                "empenhado": 346064156.3,
+                "pago": 194107719.52
               }
             ]
           }
@@ -1566,13 +1566,13 @@
         "rateado": true,
         "base": 360000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 346501090.75,
-        "liquidado": 191891666.42,
-        "pago": 184844177.88,
+        "empenhado": 346064156.3,
+        "liquidado": 197743420.79,
+        "pago": 194107719.52,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 96.3,
-        "pct_pago": 51.3
+        "pct_empenhado": 96.1,
+        "pct_pago": 53.9
       }
     },
     {
@@ -1610,7 +1610,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 3473000000.0,
-            "empenhado": 3242795016.34,
+            "empenhado": 3427192509.84,
             "liquidado": 3242795016.34,
             "pago": 3242795016.34,
             "credito_no_ano": 26497000000.0,
@@ -1628,7 +1628,7 @@
                 "credito_no_ano": 21076000000.0,
                 "fator": 0.1058,
                 "dotacao_inicial": 0.0,
-                "empenhado": 2118891860.07,
+                "empenhado": 2204405411.37,
                 "pago": 2118891860.07
               },
               {
@@ -1641,7 +1641,7 @@
                 "credito_no_ano": 5421000000.0,
                 "fator": 0.2293,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1123903156.27,
+                "empenhado": 1222787098.46,
                 "pago": 1123903156.27
               }
             ]
@@ -1677,12 +1677,12 @@
         "rateado": true,
         "base": 3473000000.0,
         "credito_no_ano": 26497000000.0,
-        "empenhado": 3242795016.34,
+        "empenhado": 3427192509.84,
         "liquidado": 3242795016.34,
         "pago": 3242795016.34,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 93.4,
+        "pct_empenhado": 98.7,
         "pct_pago": 93.4
       }
     },
@@ -1721,7 +1721,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 3330000000.0,
-            "empenhado": 3107517754.92,
+            "empenhado": 3285895969.06,
             "liquidado": 3107517754.92,
             "pago": 3107517754.92,
             "credito_no_ano": 26497000000.0,
@@ -1739,7 +1739,7 @@
                 "credito_no_ano": 21076000000.0,
                 "fator": 0.0996,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1995369016.21,
+                "empenhado": 2075897472.59,
                 "pago": 1995369016.21
               },
               {
@@ -1752,7 +1752,7 @@
                 "credito_no_ano": 5421000000.0,
                 "fator": 0.2269,
                 "dotacao_inicial": 0.0,
-                "empenhado": 1112148738.71,
+                "empenhado": 1209998496.47,
                 "pago": 1112148738.71
               }
             ]
@@ -1788,12 +1788,12 @@
         "rateado": true,
         "base": 3330000000.0,
         "credito_no_ano": 26497000000.0,
-        "empenhado": 3107517754.92,
+        "empenhado": 3285895969.06,
         "liquidado": 3107517754.92,
         "pago": 3107517754.92,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 93.3,
+        "pct_empenhado": 98.7,
         "pct_pago": 93.3
       }
     },
@@ -1929,8 +1929,8 @@
             "contaminadas": 0,
             "base": 270000000.0,
             "empenhado": 269086916.0,
-            "liquidado": 199327494.0,
-            "pago": 191153007.0,
+            "liquidado": 201062492.0,
+            "pago": 191731787.0,
             "credito_no_ano": 269086917.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 269086917.0,
@@ -1947,7 +1947,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 269086916.0,
-                "pago": 191153007.0
+                "pago": 191731787.0
               }
             ]
           }
@@ -2120,8 +2120,8 @@
         "base": 13285000000.0,
         "credito_no_ano": 13284086917.0,
         "empenhado": 13284086916.0,
-        "liquidado": 2592732077.0,
-        "pago": 2584557590.0,
+        "liquidado": 2594467075.0,
+        "pago": 2585136370.0,
         "acoes": 5,
         "acoes_ausentes": 0,
         "pct_empenhado": 100.0,
@@ -2455,8 +2455,8 @@
             "contaminadas": 0,
             "base": 194417722.0,
             "empenhado": 194415741.0,
-            "liquidado": 181955160.0,
-            "pago": 168356830.0,
+            "liquidado": 183341563.0,
+            "pago": 173181132.0,
             "credito_no_ano": 194417722.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 194417722.0,
@@ -2473,7 +2473,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 149272837.0,
-                "pago": 123264159.0
+                "pago": 128088461.0
               },
               {
                 "acao": "214N",
@@ -2509,8 +2509,8 @@
             "contaminadas": 0,
             "base": 143065710.0,
             "empenhado": 142389077.0,
-            "liquidado": 123466452.0,
-            "pago": 120726734.0,
+            "liquidado": 124794382.0,
+            "pago": 122843273.0,
             "credito_no_ano": 143065710.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 143065710.0,
@@ -2527,7 +2527,7 @@
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
                 "empenhado": 142389077.0,
-                "pago": 120726734.0
+                "pago": 122843273.0
               }
             ]
           }
@@ -2563,12 +2563,12 @@
         "base": 337483432.0,
         "credito_no_ano": 337483432.0,
         "empenhado": 336804818.0,
-        "liquidado": 305421612.0,
-        "pago": 289083564.0,
+        "liquidado": 308135945.0,
+        "pago": 296024405.0,
         "acoes": 3,
         "acoes_ausentes": 0,
         "pct_empenhado": 99.8,
-        "pct_pago": 85.7
+        "pct_pago": 87.7
       }
     },
     {
@@ -3007,9 +3007,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 305000000.0,
-            "empenhado": 293563424.11,
-            "liquidado": 162574884.05,
-            "pago": 156604095.15,
+            "empenhado": 293193243.53,
+            "liquidado": 167532620.39,
+            "pago": 164452373.49,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -3025,8 +3025,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.2103,
                 "dotacao_inicial": 0.0,
-                "empenhado": 293563424.11,
-                "pago": 156604095.15
+                "empenhado": 293193243.53,
+                "pago": 164452373.49
               }
             ]
           }
@@ -3061,13 +3061,13 @@
         "rateado": true,
         "base": 305000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 293563424.11,
-        "liquidado": 162574884.05,
-        "pago": 156604095.15,
+        "empenhado": 293193243.53,
+        "liquidado": 167532620.39,
+        "pago": 164452373.49,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 96.3,
-        "pct_pago": 51.3
+        "pct_empenhado": 96.1,
+        "pct_pago": 53.9
       }
     },
     {
@@ -3450,9 +3450,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 285000000.0,
-            "empenhado": 274313363.51,
-            "liquidado": 151914235.92,
-            "pago": 146334974.15,
+            "empenhado": 273967457.07,
+            "liquidado": 156546874.8,
+            "pago": 153668611.29,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -3468,8 +3468,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.1965,
                 "dotacao_inicial": 0.0,
-                "empenhado": 274313363.51,
-                "pago": 146334974.15
+                "empenhado": 273967457.07,
+                "pago": 153668611.29
               }
             ]
           }
@@ -3504,13 +3504,13 @@
         "rateado": true,
         "base": 285000000.0,
         "credito_no_ano": 1450206078.0,
-        "empenhado": 274313363.51,
-        "liquidado": 151914235.92,
-        "pago": 146334974.15,
+        "empenhado": 273967457.07,
+        "liquidado": 156546874.8,
+        "pago": 153668611.29,
         "acoes": 1,
         "acoes_ausentes": 0,
-        "pct_empenhado": 96.3,
-        "pct_pago": 51.3
+        "pct_empenhado": 96.1,
+        "pct_pago": 53.9
       }
     },
     {
@@ -4044,7 +4044,7 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 266512000.0,
-            "empenhado": 235870522.69,
+            "empenhado": 235851622.69,
             "liquidado": 118955550.66,
             "pago": 118955550.66,
             "credito_no_ano": 341856207.0,
@@ -4062,7 +4062,7 @@
                 "credito_no_ano": 230000000.0,
                 "fator": 1.0,
                 "dotacao_inicial": 0.0,
-                "empenhado": 199358524.0,
+                "empenhado": 199339624.0,
                 "pago": 83205639.0
               },
               {
@@ -4111,7 +4111,7 @@
         "rateado": true,
         "base": 266512000.0,
         "credito_no_ano": 341856207.0,
-        "empenhado": 235870522.69,
+        "empenhado": 235851622.69,
         "liquidado": 118955550.66,
         "pago": 118955550.66,
         "acoes": 2,
@@ -4154,9 +4154,9 @@
             "rateado": true,
             "contaminadas": 0,
             "base": 220000000.0,
-            "empenhado": 211750666.57,
-            "liquidado": 117267129.48,
-            "pago": 112960330.92,
+            "empenhado": 211483651.07,
+            "liquidado": 120843201.6,
+            "pago": 118621384.15,
             "credito_no_ano": 1450206078.0,
             "dotacao_inicial": 0.0,
             "dotacao_atual": 1450206078.0,
@@ -4172,8 +4172,8 @@
                 "credito_no_ano": 1450206078.0,
                 "fator": 0.1517,
                 "dotacao_inicial": 0.0,
-                "empenhado": 211750666.57,
-                "pago": 112960330.92
+                "empenhado": 211483651.07,
+                "pago": 118621384.15
               }
             ]
           }
@@ -4249,13 +4249,13 @@
         "rateado": true,
         "base": 250000000.0,
         "credito_no_ano": 1480206078.0,
-        "empenhado": 241750666.57,
-        "liquidado": 117267129.48,
-        "pago": 112960330.92,
+        "empenhado": 241483651.07,
+        "liquidado": 120843201.6,
+        "pago": 118621384.15,
         "acoes": 2,
         "acoes_ausentes": 0,
-        "pct_empenhado": 96.7,
-        "pct_pago": 45.2
+        "pct_empenhado": 96.6,
+        "pct_pago": 47.4
       }
     }
   ]
